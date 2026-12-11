@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PENDÊNCIA DE PUBLICAÇÃO: substituir [DOMINIO_OFICIAL] pelo domínio definitivo antes do deploy em produção. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://[DOMINIO_OFICIAL]/</loc>
+  </url>
+  <url>
+    <loc>https://[DOMINIO_OFICIAL]/endometriose/</loc>
+  </url>
+  <url>
+    <loc>https://[DOMINIO_OFICIAL]/saude-mamaria/</loc>
+  </url>
+  <url>
+    <loc>https://[DOMINIO_OFICIAL]/saude-ginecologica-reprodutiva/</loc>
+  </url>
+  <url>
+    <loc>https://[DOMINIO_OFICIAL]/segunda-leitura-de-laudos/</loc>
+  </url>
+</urlset>

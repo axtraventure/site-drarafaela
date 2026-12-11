@@ -1,0 +1,427 @@
+empresa:
+  nome: "Dra. Rafaela Argones"
+  segmento: "Radiologia e Diagnóstico por Imagem"
+  especialidade: "Diagnóstico por Imagem da Mulher"
+  crm: "CRM-BA 18659"
+  rqe: "RQE 10528"
+  cidade: "Salvador"
+  estado: "BA"
+  pais: "BR"
+  telefone: "5571984214495"
+  whatsapp: "5571984214495"
+  whatsapp_url: "https://wa.me/5571984214495"
+  clinica: "Alpha Clínica de Imagem"
+  endereco: "Avenida Luís Viana Filho, 7416, Edifício Alpha Medical Center, sala 504, Alphaville I, Salvador - BA, CEP 41730-101"
+  horario: "Segunda a sexta-feira, das 08h às 18h, mediante agendamento prévio."
+  bairros_atendidos: "Alphaville I, Salvador, Região Metropolitana e demais cidades da Bahia"
+  google_maps_iframe: ""
+
+logo_path: "/assets/img/logo.png"
+
+redes_sociais:
+  instagram: "https://www.instagram.com/rafaelaargones/"
+  facebook: ""
+  linkedin: "https://br.linkedin.com/in/rafaela-argones-23643147"
+
+branding:
+  tom: "Premium, sofisticado, elegante, moderno, profissional, humanizado, acolhedor e cientificamente fundamentado."
+  conceito: "Precisão no olhar. Sensibilidade no cuidado."
+  personalidade:
+    - "Autoridade médica"
+    - "Credibilidade"
+    - "Precisão"
+    - "Sensibilidade"
+    - "Acolhimento"
+    - "Confiança"
+    - "Respeito à individualidade feminina"
+  linguagem: "Clara, acessível e natural, sem excesso de termos técnicos, apelos comerciais ou promessas de resultados."
+  paleta:
+    primaria: ""
+    secundaria: ""
+    fundo: ""
+    texto: ""
+  estilo_visual: "Editorial médico premium, sofisticado, minimalista e acolhedor."
+  referencia_visual: "https://deboramaranhao.com.br/"
+  emojis: false
+  icones_decorativos: false
+
+seo:
+  palavra_chave_principal: "Radiologista em Salvador"
+  palavras_secundarias:
+    - "Radiologia da Mulher em Salvador"
+    - "Diagnóstico por Imagem da Mulher"
+    - "Radiologista especialista em Endometriose"
+    - "Ultrassom para Endometriose em Salvador"
+    - "Mapeamento de Endometriose em Salvador"
+    - "Ressonância Magnética para Endometriose"
+    - "Ultrassom de Mama em Salvador"
+    - "Ressonância Magnética das Mamas em Salvador"
+    - "Diagnóstico por Imagem da Infertilidade Feminina"
+    - "Histerorressonância em Salvador"
+    - "Diagnóstico por Imagem de Tumores Ginecológicos"
+    - "Segunda Leitura de Laudos"
+    - "Segunda Opinião em Exames de Imagem"
+    - "Radiologista em Alphaville Salvador"
+  area_atuacao: "Salvador, Região Metropolitana e Bahia"
+  estrategias:
+    seo_local: true
+    seo_semantico: true
+    geo: true
+    aeo: true
+    eeat: true
+    dados_estruturados: true
+    interlinkagem_interna: true
+    metadados_individuais: true
+    urls_amigaveis: true
+    sitemap_xml: true
+    robots_txt: true
+    canonical_individual: true
+
+publico_alvo:
+  principal:
+    - "Mulheres com suspeita ou diagnóstico de endometriose"
+    - "Mulheres com cólicas intensas e dores pélvicas persistentes"
+    - "Mulheres em investigação de infertilidade"
+    - "Mulheres que necessitam de exames de imagem das mamas"
+    - "Pacientes com alterações mamárias ou ginecológicas"
+    - "Pacientes em investigação ou acompanhamento de tumores ginecológicos"
+    - "Mulheres que necessitam de uma segunda opinião sobre exames de imagem"
+    - "Pacientes que valorizam atendimento especializado, individualizado e acolhedor"
+
+  secundario:
+    - "Ginecologistas"
+    - "Mastologistas"
+    - "Oncologistas"
+    - "Cirurgiões ginecológicos"
+    - "Especialistas em reprodução humana"
+    - "Médicos que encaminham pacientes para avaliações especializadas por imagem"
+
+locais_de_atuacao:
+  clinica:
+    - nome: "Alpha Clínica de Imagem"
+      localizacao: "Alpha Medical Center, Alphaville I, Salvador - BA"
+      vinculo: "Proprietária e médica radiologista"
+
+  hospitais:
+    - nome: "Hospital Aliança Star"
+      cidade: "Salvador"
+      atuacao: "Ressonância Magnética"
+
+    - nome: "Hospital Cardiopulmonar"
+      cidade: "Salvador"
+      atuacao: "Ressonância Magnética"
+
+    - nome: "Hospital São Rafael"
+      cidade: "Salvador"
+      atuacao: "Ressonância Magnética"
+
+    - nome: "Hospital Aeroporto"
+      cidade: "Salvador"
+      atuacao: "Ressonância Magnética"
+
+  observacao: "A disponibilidade de cada exame e protocolo deve ser confirmada pelo WhatsApp oficial. Não afirmar que todos os exames são realizados em todos os hospitais."
+
+formacao_profissional:
+  status: "Pendente de validação pela médica"
+  publicar_antes_da_validacao: false
+  curriculo:
+    - "Graduação em Medicina pela Universidade Federal da Bahia (UFBA), em 2007."
+    - "Residência Médica em Radiologia e Diagnóstico por Imagem pela UFBA, no Hospital Universitário Professor Edgard Santos, em 2009."
+    - "Estágio de especialização em Ressonância Magnética na Clínica Image Memorial, em 2011."
+    - "Formação complementar em Radiologia da Mulher na Clínica Felippe Mattoso."
+    - "Pós-graduação em Radiologia da Mulher no Hospital Israelita Albert Einstein."
+    - "Fellowship Observer na Stanford University School of Medicine, nos Estados Unidos."
+    - "Título de especialista pelo Colégio Brasileiro de Radiologia e Diagnóstico por Imagem (CBR)."
+    - "Atuação acadêmica, ensino médico e participação em congressos e eventos científicos."
+
+servicos:
+  - nome: "Ultrassom para Pesquisa e Mapeamento de Endometriose"
+    descricao: "Avaliação especializada por ultrassonografia direcionada à investigação e ao mapeamento da endometriose."
+    slug: "ultrassom-mapeamento-endometriose"
+    pagina: "endometriose"
+
+  - nome: "Ressonância Magnética de Pelve para Endometriose"
+    descricao: "Avaliação por ressonância magnética direcionada à investigação da endometriose e de sua extensão."
+    slug: "ressonancia-magnetica-endometriose"
+    pagina: "endometriose"
+
+  - nome: "Ultrassom de Mama"
+    descricao: "Avaliação ultrassonográfica das mamas, considerando a indicação clínica e as características individuais de cada paciente."
+    slug: "ultrassom-de-mama"
+    pagina: "saude-mamaria"
+
+  - nome: "Ressonância Magnética das Mamas"
+    descricao: "Exame de imagem complementar para avaliação mamária, conforme indicação médica."
+    slug: "ressonancia-magnetica-mamas"
+    pagina: "saude-mamaria"
+
+  - nome: "Avaliação por Imagem da Infertilidade Feminina"
+    descricao: "Investigação por imagem de possíveis alterações anatômicas e condições ginecológicas relacionadas à infertilidade feminina."
+    slug: "avaliacao-infertilidade-feminina"
+    pagina: "saude-ginecologica-reprodutiva"
+
+  - nome: "Histerorressonância"
+    descricao: "Avaliação especializada por ressonância magnética voltada à investigação do útero e das tubas uterinas, conforme indicação e protocolo."
+    slug: "histerorressonancia"
+    pagina: "saude-ginecologica-reprodutiva"
+
+  - nome: "Avaliação por Imagem de Tumores Ginecológicos"
+    descricao: "Avaliação especializada por imagem para contribuir com a investigação, caracterização e acompanhamento de tumores ginecológicos."
+    slug: "tumores-ginecologicos"
+    pagina: "saude-ginecologica-reprodutiva"
+
+  - nome: "Segunda Leitura de Laudos e Exames de Imagem"
+    descricao: "Avaliação complementar especializada de exames relacionados à saúde da mulher, considerando as imagens originais, os achados anteriores e a história clínica da paciente."
+    slug: "segunda-leitura-de-laudos"
+    pagina: "segunda-leitura-de-laudos"
+
+diferenciais:
+  - "Atuação dedicada ao diagnóstico por imagem da mulher"
+  - "Conhecimento especializado na investigação de endometriose"
+  - "Atuação na avaliação por imagem da infertilidade feminina"
+  - "Experiência em diagnóstico por imagem da saúde mamária"
+  - "Avaliação especializada de tumores ginecológicos"
+  - "Medicina baseada em evidências científicas"
+  - "Atualização profissional contínua"
+  - "Precisão e atenção aos detalhes na interpretação dos exames"
+  - "Avaliação criteriosa e individualizada"
+  - "Atendimento humanizado, com escuta, sensibilidade e acolhedimento"
+  - "Atuação clínica e hospitalar em Salvador"
+  - "Proprietária da Alpha Clínica de Imagem"
+  - "Segunda leitura especializada de exames relacionados à saúde feminina"
+
+prova_social: []
+
+avaliacoes:
+  possui_avaliacoes_google: false
+  exibir_secao: false
+  adicionar_posteriormente: true
+  nota_media: ""
+  quantidade: ""
+
+cta_principal: "Agende seu exame"
+
+conversao:
+  canal: "WhatsApp"
+  url: "https://wa.me/5571984214495"
+  formularios: false
+  whatsapp_flutuante: true
+  ctas_secundarios:
+    - "Agende seu atendimento"
+    - "Entre em contato"
+    - "Conheça minhas áreas de atuação"
+  observacao: "Todos os CTAs de agendamento e contato devem direcionar ao WhatsApp oficial. CTAs de navegação podem direcionar às páginas internas ou âncoras."
+
+dominio: ""
+
+tipo_site: "multi-page"
+
+total_paginas: 5
+
+navegacao:
+  - nome: "Início"
+    url: "/"
+
+  - nome: "Endometriose"
+    url: "/endometriose/"
+
+  - nome: "Saúde Mamária"
+    url: "/saude-mamaria/"
+
+  - nome: "Saúde Ginecológica e Reprodutiva"
+    url: "/saude-ginecologica-reprodutiva/"
+
+  - nome: "Segunda Leitura de Laudos"
+    url: "/segunda-leitura-de-laudos/"
+
+paginas:
+  - id: "home"
+    nome: "Home"
+    url: "/"
+    arquivo: "index.html"
+    seo:
+      palavra_chave_principal: "Radiologista em Salvador"
+      title: "Dra. Rafaela Argones | Radiologista em Salvador"
+      meta_description: "Radiologia e diagnóstico por imagem da mulher em Salvador. Avaliação especializada em endometriose, saúde mamária, infertilidade feminina e segunda leitura de laudos."
+    hero:
+      h1: "Radiologia e Diagnóstico por Imagem da Mulher em Salvador"
+      frase: "Precisão no olhar. Sensibilidade no cuidado."
+      descricao: "Médica especialista em Radiologia e Diagnóstico por Imagem, com atuação dedicada à investigação de endometriose, infertilidade feminina, tumores ginecológicos e saúde mamária. Unindo conhecimento científico, tecnologia e acolhimento para uma avaliação cuidadosa e individualizada."
+      identificacao: "CRM-BA 18659 | RQE 10528"
+      localizacao: "Alphaville I · Salvador – BA"
+      cta_principal: "Agende seu exame"
+      cta_secundario: "Conheça minhas áreas de atuação"
+      ancora_cta_secundario: "#areas-de-atuacao"
+    objetivo: "Apresentar a médica, estabelecer autoridade profissional, apresentar suas áreas de atuação e direcionar pacientes para as páginas especializadas e para o agendamento."
+
+  - id: "endometriose"
+    nome: "Endometriose"
+    url: "/endometriose/"
+    arquivo: "endometriose/index.html"
+    seo:
+      palavra_chave_principal: "Exames para Endometriose em Salvador"
+      palavras_secundarias:
+        - "Ultrassom para Endometriose em Salvador"
+        - "Mapeamento de Endometriose"
+        - "Ressonância Magnética de Pelve para Endometriose"
+        - "Diagnóstico por Imagem da Endometriose"
+      title: "Exames para Endometriose em Salvador | Dra. Rafaela Argones"
+      meta_description: "Avaliação especializada por imagem da endometriose em Salvador, com ultrassonografia para pesquisa e mapeamento e ressonância magnética de pelve."
+    servicos:
+      - "Ultrassom para pesquisa e mapeamento de endometriose"
+      - "Ressonância magnética de pelve para investigação de endometriose"
+    objetivo: "Apresentar os exames de imagem utilizados na investigação da endometriose, esclarecer dúvidas e orientar o agendamento."
+    conteudo: "Utilizar integralmente os textos aprovados para esta página."
+
+  - id: "saude-mamaria"
+    nome: "Saúde Mamária"
+    url: "/saude-mamaria/"
+    arquivo: "saude-mamaria/index.html"
+    seo:
+      palavra_chave_principal: "Exames de Imagem das Mamas em Salvador"
+      palavras_secundarias:
+        - "Ultrassom de Mama em Salvador"
+        - "Ressonância Magnética das Mamas em Salvador"
+        - "Diagnóstico por Imagem da Mama"
+        - "Radiologia Mamária"
+      title: "Exames de Imagem das Mamas em Salvador | Dra. Rafaela Argones"
+      meta_description: "Avaliação especializada por imagem da saúde mamária em Salvador, com ultrassonografia e ressonância magnética das mamas, conforme indicação médica."
+    servicos:
+      - "Ultrassom de mama"
+      - "Ressonância magnética das mamas"
+    objetivo: "Apresentar os exames de imagem das mamas, suas indicações e seu papel na avaliação da saúde mamária."
+    conteudo: "Utilizar integralmente os textos aprovados para esta página."
+
+  - id: "saude-ginecologica-reprodutiva"
+    nome: "Saúde Ginecológica e Reprodutiva"
+    url: "/saude-ginecologica-reprodutiva/"
+    arquivo: "saude-ginecologica-reprodutiva/index.html"
+    seo:
+      palavra_chave_principal: "Diagnóstico por Imagem Ginecológica em Salvador"
+      palavras_secundarias:
+        - "Avaliação por Imagem da Infertilidade Feminina"
+        - "Histerorressonância em Salvador"
+        - "Exames de Imagem para Infertilidade"
+        - "Diagnóstico por Imagem de Tumores Ginecológicos"
+        - "Ressonância Magnética Ginecológica"
+      title: "Saúde Ginecológica e Reprodutiva em Salvador | Dra. Rafaela Argones"
+      meta_description: "Diagnóstico por imagem da saúde ginecológica e reprodutiva em Salvador, com avaliação da infertilidade feminina, histerorressonância e tumores ginecológicos."
+    servicos:
+      - "Avaliação por imagem da infertilidade feminina"
+      - "Histerorressonância"
+      - "Avaliação por imagem de tumores ginecológicos"
+    objetivo: "Apresentar a contribuição dos exames de imagem na investigação de alterações ginecológicas, infertilidade feminina e tumores ginecológicos."
+    conteudo: "Utilizar integralmente os textos aprovados para esta página."
+
+  - id: "segunda-leitura-de-laudos"
+    nome: "Segunda Leitura de Laudos"
+    url: "/segunda-leitura-de-laudos/"
+    arquivo: "segunda-leitura-de-laudos/index.html"
+    seo:
+      palavra_chave_principal: "Segunda Leitura de Laudos em Salvador"
+      palavras_secundarias:
+        - "Segunda Opinião em Exames de Imagem"
+        - "Segunda Leitura de Ressonância Magnética"
+        - "Revisão de Exames de Imagem"
+        - "Segunda Opinião em Radiologia da Mulher"
+      title: "Segunda Leitura de Laudos em Salvador | Dra. Rafaela Argones"
+      meta_description: "Segunda leitura especializada de laudos e exames de imagem relacionados à saúde da mulher, considerando as imagens originais e a história clínica."
+    servicos:
+      - "Segunda leitura de laudos e exames de imagem"
+    objetivo: "Explicar como funciona a avaliação complementar especializada de exames de imagem e orientar pacientes que buscam uma segunda opinião."
+    conteudo: "Utilizar integralmente os textos aprovados para esta página."
+
+faq_home:
+  - pergunta: "Onde a Dra. Rafaela Argones atende em Salvador?"
+    resposta: "Atendo na Alpha Clínica de Imagem, localizada no Alpha Medical Center, em Alphaville I, Salvador – BA, além da minha atuação nos hospitais Aliança Star, Cardiopulmonar, São Rafael e Aeroporto."
+
+  - pergunta: "Quais são as especialidades e áreas de atuação da Dra. Rafaela Argones?"
+    resposta: "Sou médica especialista em Radiologia e Diagnóstico por Imagem, com atuação dedicada à investigação de endometriose, infertilidade feminina, tumores ginecológicos, saúde mamária e segunda leitura de exames de imagem."
+
+  - pergunta: "Onde fazer ultrassom para pesquisa de endometriose em Salvador?"
+    resposta: "Atendo na Alpha Clínica de Imagem, em Alphaville I, Salvador. Entre em contato para informações sobre disponibilidade, preparo e agendamento do ultrassom direcionado à pesquisa de endometriose."
+
+  - pergunta: "Em quais hospitais a Dra. Rafaela realiza ressonância magnética?"
+    resposta: "Minha atuação em ressonância magnética acontece nos hospitais Aliança Star, Cardiopulmonar, São Rafael e Aeroporto, em Salvador. A disponibilidade de cada exame deve ser confirmada no agendamento."
+
+  - pergunta: "A Dra. Rafaela realiza segunda leitura de laudos?"
+    resposta: "Sim. Realizo avaliações complementares de exames de imagem relacionados à saúde da mulher, considerando as imagens originais, os achados anteriores e a história clínica de cada paciente."
+
+  - pergunta: "O atendimento é particular ou por convênio?"
+    resposta: "Para informações sobre modalidades de atendimento, convênios, valores e disponibilidade, entre em contato com a equipe pelo WhatsApp."
+
+  - pergunta: "Como agendar um exame com a Dra. Rafaela Argones?"
+    resposta: "O agendamento pode ser solicitado pelo WhatsApp (71) 98421-4495, onde você receberá informações sobre disponibilidade, locais de realização e orientações para seus exames."
+
+componentes_globais:
+  header:
+    logo: true
+    menu_navegacao: true
+    menu_mobile: true
+    botao_agendamento: true
+
+  footer:
+    nome: "Dra. Rafaela Argones"
+    especialidade: "Radiologia e Diagnóstico por Imagem"
+    identificacao: "CRM-BA 18659 | RQE 10528"
+    endereco: true
+    telefone: true
+    whatsapp: true
+    redes_sociais: true
+    links_paginas: true
+    direitos_autorais: true
+    politica_privacidade: true
+
+  whatsapp_flutuante:
+    ativo: true
+    url: "https://wa.me/5571984214495"
+
+diretrizes_de_conteudo:
+  preservar_textos_aprovados: true
+  preservar_ordem_das_secoes_aprovadas: true
+  inventar_informacoes: false
+  prometer_resultados_medicos: false
+  utilizar_apelos_comerciais_excessivos: false
+  repetir_palavras_chave_excessivamente: false
+  repetir_crm_rqe_nas_heroes_internas: false
+  manter_identificacao_medica_no_rodape: true
+  respeitar_publicidade_medica: true
+  validar_conteudos_medicos_antes_da_publicacao: true
+  adicionar_avaliacoes_somente_quando_disponiveis: true
+
+requisitos_tecnicos:
+  responsividade: true
+  mobile_first: true
+  acessibilidade: true
+  html_semantico: true
+  carregamento_otimizado: true
+  imagens_otimizadas: true
+  alt_text_descritivo: true
+  navegacao_integrada: true
+  seo_individual_por_pagina: true
+  links_internos_contextualizados: true
+  dados_estruturados:
+    - "Physician"
+    - "WebSite"
+    - "WebPage"
+    - "BreadcrumbList"
+    - "FAQPage"
+  hospedagem: ""
+  repositorio_github: ""
+  projeto_netlify: ""
+
+materiais_disponiveis:
+  logo: true
+  fotos_profissionais: true
+  textos_institucionais: true
+  textos_paginas_internas: true
+
+pendencias:
+  - "Validar a formação e trajetória profissional com a médica."
+  - "Definir os códigos exatos da paleta de cores a partir da identidade visual."
+  - "Inserir o iframe oficial do Google Maps."
+  - "Consolidar os textos finais das cinco páginas."
+  - "Confirmar os locais de realização de cada exame e protocolo."
+  - "Validar os conteúdos médicos antes da publicação."
+  - "Definir domínio e hospedagem."
+  - "Adicionar avaliações do Google posteriormente."

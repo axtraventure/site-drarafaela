@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exames de Imagem das Mamas em Salvador | Dra. Rafaela Argones</title>
+  <meta name="description" content="Avaliação especializada por imagem da saúde mamária em Salvador, com ultrassonografia e ressonância magnética das mamas, conforme indicação médica.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Ultrassom de Mama e Ressonância em Salvador | Dra. Rafaela Argones">
+  <meta property="og:description" content="Diagnóstico por imagem da saúde mamária em Salvador, com avaliação criteriosa, conhecimento científico e atendimento individualizado.">
+  <!-- Canonical e og:image pendentes de definição do domínio oficial e envio dos assets -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body x-data="{ mobileMenuOpen: false }">
+
+  <!-- HEADER GLOBAL -->
+  <header class="site-header">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <a href="/" class="flex items-center gap-3 shrink-0" aria-label="Dra. Rafaela Argones — Página Inicial" data-placeholder="/assets/img/logo.png">
+          <span class="w-10 h-10 rounded-full border border-[#6E2E3A]/40 flex items-center justify-center font-serif-editorial text-lg font-semibold text-[#6E2E3A]">RA</span>
+          <span class="hidden sm:flex flex-col leading-tight">
+            <span class="font-serif-editorial text-lg font-medium text-[#4A2C2A]">Dra. Rafaela Argones</span>
+            <span class="text-[11px] uppercase tracking-[0.12em] text-[#736D66]">Radiologia da Mulher</span>
+          </span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Menu principal">
+          <a href="/" class="nav-link">Início</a>
+          <a href="/endometriose/" class="nav-link">Endometriose</a>
+          <a href="/saude-mamaria/" class="nav-link is-active" aria-current="page">Saúde Mamária</a>
+          <a href="/saude-ginecologica-reprodutiva/" class="nav-link">Saúde Ginecológica e Reprodutiva</a>
+          <a href="/segunda-leitura-de-laudos/" class="nav-link">Segunda Leitura de Laudos</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive hidden sm:inline-flex">Agende seu exame</a>
+          <button type="button" @click="mobileMenuOpen = !mobileMenuOpen" :aria-expanded="mobileMenuOpen" aria-controls="mobile-menu" class="lg:hidden p-2 rounded border border-[#E5DFD7] text-[#4A2C2A]" aria-label="Abrir menu de navegação">
+            <span class="sr-only">Menu</span>
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              <path x-show="mobileMenuOpen" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" x-show="mobileMenuOpen" x-cloak x-transition class="lg:hidden bg-[#FAF8F5] border-t border-[#E5DFD7]">
+      <nav class="max-w-6xl mx-auto px-4 py-5 flex flex-col gap-3" aria-label="Menu principal móvel">
+        <a href="/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Início</a>
+        <a href="/endometriose/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Endometriose</a>
+        <a href="/saude-mamaria/" class="py-2 text-sm font-semibold text-[#4A2C2A]" aria-current="page" @click="mobileMenuOpen = false">Saúde Mamária</a>
+        <a href="/saude-ginecologica-reprodutiva/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Saúde Ginecológica e Reprodutiva</a>
+        <a href="/segunda-leitura-de-laudos/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Segunda Leitura de Laudos</a>
+        <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive mt-2 w-full text-center">Agende seu exame</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SEÇÃO 01 — HERO -->
+    <section id="hero-saude-mamaria" class="bg-sand relative overflow-hidden py-10 lg:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Breadcrumb" class="mb-6 text-xs text-[#736D66]">
+          <ol class="flex items-center gap-2">
+            <li><a href="/" class="hover:text-[#4A2C2A] underline underline-offset-2">Início</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="text-[#4A2C2A] font-medium">Saúde Mamária</li>
+          </ol>
+        </nav>
+
+        <div class="grid lg:grid-cols-12 items-center gap-8 lg:gap-0">
+          <div class="lg:col-span-6 lg:z-10 bg-[#FAF8F5] border border-[#E5DFD7] rounded-lg p-7 sm:p-10 shadow-sm">
+            <span class="eyebrow-label mb-4">SAÚDE MAMÁRIA</span>
+            <h1 class="heading-editorial text-3xl sm:text-4xl lg:text-[2.55rem] mb-4">
+              Ultrassom de Mama e Ressonância Magnética das Mamas em Salvador
+            </h1>
+            <div class="space-y-4 text-[15px] text-[#4A4642] mb-6">
+              <p>
+                Cuidar da saúde das mamas é parte essencial do cuidado com a saúde da mulher. A investigação de alterações mamárias e a avaliação complementar de exames exigem atenção, conhecimento especializado e sensibilidade.
+              </p>
+              <p>
+                Por meio do diagnóstico por imagem, meu propósito é oferecer uma avaliação criteriosa e individualizada, unindo conhecimento científico, precisão e acolhimento em cada etapa da investigação da saúde mamária.
+              </p>
+            </div>
+            <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu exame</a>
+          </div>
+
+          <div class="lg:col-span-7 lg:-ml-12">
+            <div class="img-placeholder min-h-[320px] sm:min-h-[420px] lg:min-h-[480px] w-full" role="img" aria-label="Placeholder para imagem da Hero da página Saúde Mamária">
+              <span class="img-placeholder-badge">Placeholder — Hero Saúde Mamária</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/hero-saude-mamaria.webp</code><br>Sugestão: 1200 × 850 px</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 02 — ATENÇÃO À SAÚDE DAS MAMAS -->
+    <section id="investigacao-alteracoes-mamarias" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10">
+          <span class="eyebrow-label mb-3">ATENÇÃO À SAÚDE DAS MAMAS</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Quando investigar alterações nas mamas?
+          </h2>
+          <div class="space-y-4 text-[15px] text-[#4A4642]">
+            <p>
+              A saúde mamária merece atenção em todas as fases da vida. Conhecer o próprio corpo, perceber possíveis alterações e manter o acompanhamento médico são atitudes importantes para o cuidado com a saúde da mulher.
+            </p>
+            <p>
+              Os exames de imagem desempenham um papel fundamental na investigação de alterações mamárias, contribuindo para a identificação e caracterização de diferentes achados e auxiliando nas decisões médicas.
+            </p>
+          </div>
+        </div>
+
+        <h3 class="subheading-editorial text-xl mb-5">Alterações que merecem atenção</h3>
+        <div class="grid sm:grid-cols-2 gap-4 mb-6">
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Presença de nódulos ou caroços nas mamas.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Dor mamária localizada e persistente.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Alterações no formato ou tamanho das mamas.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Secreção espontânea pelo mamilo.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Alterações na pele ou retração do mamilo.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Presença de nódulos na região das axilas.</span></div>
+          <div class="editorial-pill-item sm:col-span-2"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Alterações identificadas em exames anteriores.</span></div>
+        </div>
+        <p class="text-sm text-[#4A4642]">
+          Nem toda alteração mamária está relacionada a uma doença grave. Entretanto, mudanças suspeitas devem ser avaliadas prontamente por um médico, respeitando as particularidades e a história clínica de cada mulher.
+        </p>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 03 — ULTRASSONOGRAFIA MAMÁRIA -->
+    <section id="ultrassom-de-mama" class="bg-sand py-16 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <article class="editorial-card p-7 sm:p-10">
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-4">
+              <div class="img-placeholder aspect-[4/5] w-full" role="img" aria-label="Placeholder para imagem do exame de ultrassom de mama">
+                <span class="img-placeholder-badge">Placeholder — Ultrassom de Mama</span>
+                <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/mama-ultrassom.webp</code><br>Sugestão: 700 × 875 px</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-8">
+              <span class="eyebrow-label mb-3">ULTRASSONOGRAFIA MAMÁRIA</span>
+              <h2 class="heading-editorial text-3xl sm:text-[2.1rem] mb-4">
+                Ultrassom de Mama em Salvador
+              </h2>
+              <div class="space-y-4 text-[15px] text-[#4A4642] mb-6">
+                <p>
+                  O ultrassom de mama é um exame de imagem que utiliza ondas sonoras para avaliar as estruturas mamárias, permitindo a investigação de alterações e a caracterização de achados identificados durante a avaliação clínica ou em exames anteriores.
+                </p>
+                <p>
+                  Por não utilizar radiação ionizante, a ultrassonografia mamária é um importante recurso diagnóstico em diferentes situações clínicas, podendo complementar outros exames de imagem conforme a indicação médica.
+                </p>
+              </div>
+
+              <h3 class="subheading-editorial text-lg mb-3">O que pode ser avaliado pelo ultrassom de mama?</h3>
+              <ul class="grid sm:grid-cols-2 gap-2.5 text-sm text-[#4A4642] mb-6">
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Nódulos e outras alterações mamárias.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Cistos e lesões sólidas.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Alterações dos tecidos mamários.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Regiões correspondentes a sintomas localizados.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Linfonodos axilares, quando indicado.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Achados identificados em exames anteriores.</span></li>
+              </ul>
+
+              <h3 class="subheading-editorial text-lg mb-2">Como é realizado o ultrassom de mama?</h3>
+              <div class="space-y-3 text-[15px] text-[#4A4642] mb-6">
+                <p>
+                  O exame é realizado com um transdutor posicionado sobre a pele, permitindo a avaliação das estruturas mamárias em tempo real. Geralmente, não exige preparo específico.
+                </p>
+                <p>
+                  A análise das imagens considera a história clínica da paciente, os sintomas apresentados e os resultados de exames anteriores, quando disponíveis.
+                </p>
+              </div>
+
+              <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu ultrassom de mama</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 04 — RESSONÂNCIA MAGNÉTICA DAS MAMAS -->
+    <section id="ressonancia-magnetica-das-mamas" class="bg-cream py-16 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <article class="editorial-card p-7 sm:p-10">
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-8 order-2 lg:order-1">
+              <span class="eyebrow-label mb-3">AVALIAÇÃO COMPLEMENTAR POR IMAGEM</span>
+              <h2 class="heading-editorial text-3xl sm:text-[2.1rem] mb-4">
+                Ressonância Magnética das Mamas em Salvador
+              </h2>
+              <div class="space-y-4 text-[15px] text-[#4A4642] mb-6">
+                <p>
+                  A ressonância magnética das mamas é um método de diagnóstico por imagem que permite uma avaliação detalhada dos tecidos mamários, oferecendo informações complementares em situações clínicas específicas.
+                </p>
+                <p>
+                  O exame pode contribuir para a investigação de alterações mamárias, para a avaliação de pacientes com risco elevado de câncer de mama e para o planejamento e acompanhamento de determinadas condições clínicas, conforme indicação médica.
+                </p>
+              </div>
+
+              <h3 class="subheading-editorial text-lg mb-3">Quando a ressonância magnética das mamas pode ser indicada?</h3>
+              <ul class="grid sm:grid-cols-2 gap-2.5 text-sm text-[#4A4642] mb-6">
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Avaliação complementar de alterações mamárias.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Investigação de achados em outros exames, em situações selecionadas.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Rastreamento complementar em pacientes de alto risco.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Avaliação da extensão de lesões previamente diagnosticadas.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Planejamento e acompanhamento do tratamento oncológico.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Avaliação da integridade de implantes mamários, quando indicada.</span></li>
+              </ul>
+
+              <h3 class="subheading-editorial text-lg mb-2">Ressonância magnética das mamas com contraste</h3>
+              <div class="space-y-3 text-[15px] text-[#4A4642] mb-6">
+                <p>
+                  Em muitas investigações mamárias, especialmente na avaliação de possíveis tumores, utiliza-se contraste intravenoso para auxiliar na caracterização dos tecidos e das alterações identificadas.
+                </p>
+                <p>
+                  A necessidade de contraste, o protocolo e as orientações de preparo dependem da finalidade do exame e das condições clínicas de cada paciente.
+                </p>
+              </div>
+
+              <h3 class="subheading-editorial text-lg mb-2">Onde realizar a ressonância magnética das mamas em Salvador?</h3>
+              <p class="text-[15px] text-[#4A4642] mb-3">
+                Minha atuação em ressonância magnética acontece nas seguintes instituições hospitalares de Salvador:
+              </p>
+              <ul class="grid sm:grid-cols-2 gap-2.5 text-sm text-[#2C2A29] mb-4">
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital Aliança Star.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital Cardiopulmonar.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital São Rafael.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital Aeroporto.</span></li>
+              </ul>
+              <p class="text-sm text-[#4A4642] mb-6">
+                Entre em contato para confirmar a disponibilidade da ressonância magnética das mamas, o local de realização e as orientações de agendamento.
+              </p>
+
+              <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende sua ressonância de mamas</a>
+            </div>
+
+            <div class="lg:col-span-4 order-1 lg:order-2">
+              <div class="img-placeholder aspect-[4/5] w-full" role="img" aria-label="Placeholder para imagem do exame de ressonância magnética das mamas">
+                <span class="img-placeholder-badge">Placeholder — RM das Mamas</span>
+                <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/mama-ressonancia.webp</code><br>Sugestão: 700 × 875 px</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 05 — CONHEÇA OS EXAMES -->
+    <section id="comparativo-exames-mamarios" class="bg-sand py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="eyebrow-label mb-3">CONHEÇA OS EXAMES</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Mamografia, ultrassom ou ressonância magnética: qual a diferença?
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            Os exames de imagem das mamas possuem características e indicações diferentes. Cada método oferece informações específicas que podem contribuir, de maneira complementar, para a avaliação da saúde mamária.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 mb-10">
+          <div class="editorial-card p-7">
+            <h3 class="subheading-editorial text-lg mb-4">01 — Mamografia</h3>
+            <ul class="space-y-3 text-sm text-[#4A4642]">
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Utiliza raios X em baixa dose para avaliar as estruturas mamárias.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>É um dos principais métodos utilizados no rastreamento do câncer de mama.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Permite identificar alterações como nódulos, calcificações e distorções da arquitetura mamária.</span></li>
+            </ul>
+          </div>
+
+          <div class="editorial-card p-7">
+            <h3 class="subheading-editorial text-lg mb-4">02 — Ultrassonografia mamária</h3>
+            <ul class="space-y-3 text-sm text-[#4A4642]">
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Utiliza ondas sonoras, sem radiação ionizante.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Auxilia na caracterização de nódulos, cistos e outras alterações.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Pode complementar a mamografia e outros exames conforme indicação médica.</span></li>
+            </ul>
+          </div>
+
+          <div class="editorial-card p-7">
+            <h3 class="subheading-editorial text-lg mb-4">03 — Ressonância magnética</h3>
+            <ul class="space-y-3 text-sm text-[#4A4642]">
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Utiliza campo magnético e ondas de radiofrequência, sem radiação ionizante.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Permite uma avaliação detalhada dos tecidos mamários.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>É indicada em situações específicas, incluindo investigações complementares e rastreamento de pacientes selecionadas de alto risco.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center max-w-3xl mx-auto">
+          <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic mb-3">
+            Cada exame tem sua importância no cuidado com a saúde das mamas.
+          </p>
+          <p class="text-sm text-[#4A4642]">
+            A escolha do método depende da idade, dos sintomas, do histórico clínico, dos fatores de risco e da indicação médica. O ultrassom e a ressonância magnética não substituem automaticamente a mamografia quando esta é indicada.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 06 — AVALIAÇÃO ESPECIALIZADA -->
+    <section id="avaliacao-especializada-mamaria" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5">
+            <div class="img-placeholder aspect-[4/5] w-full max-w-md mx-auto" role="img" aria-label="Placeholder para imagem da seção de avaliação especializada mamária">
+              <span class="img-placeholder-badge">Placeholder — Avaliação Mamária</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/mama-avaliacao.webp</code><br>Sugestão: 600 × 750 px</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <span class="eyebrow-label mb-3">UM OLHAR ALÉM DAS IMAGENS</span>
+            <h2 class="heading-editorial text-3xl sm:text-4xl mb-5">
+              Diagnóstico por imagem das mamas com atenção a cada detalhe
+            </h2>
+            <div class="space-y-4 text-[15px] text-[#4A4642] mb-6">
+              <p>
+                Receber a indicação de um exame complementar ou identificar uma alteração nas mamas pode despertar dúvidas, inseguranças e preocupações.
+              </p>
+              <p>
+                Acredito que a avaliação por imagem deve ir além da interpretação dos achados. Compreender a história clínica, considerar os exames anteriores e respeitar o momento vivido por cada mulher são aspectos importantes de uma investigação cuidadosa.
+              </p>
+              <p>
+                Minha atuação em radiologia da mulher é fundamentada no conhecimento científico, na atualização profissional e na sensibilidade, buscando oferecer informações que contribuam para o acompanhamento médico e para a compreensão da saúde mamária.
+              </p>
+            </div>
+
+            <h3 class="subheading-editorial text-lg mb-3">O que orienta minha atuação</h3>
+            <ul class="grid sm:grid-cols-2 gap-2.5 text-sm text-[#4A4642] mb-6">
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Conhecimento especializado em diagnóstico por imagem da mulher.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Avaliação criteriosa das alterações mamárias.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Análise individualizada do contexto clínico.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Atenção à comparação com exames anteriores.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Medicina baseada em evidências científicas.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Acolhimento e respeito às particularidades de cada paciente.</span></li>
+            </ul>
+
+            <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic mb-6">
+              Cada imagem carrega uma história que merece ser compreendida com conhecimento, atenção e sensibilidade.
+            </p>
+            <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu atendimento</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 07 — PERGUNTAS FREQUENTES -->
+    <section id="faq-saude-mamaria" class="bg-sand py-16 lg:py-24" x-data="{ openItem: 1 }">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="eyebrow-label mb-3">PERGUNTAS FREQUENTES</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Dúvidas sobre os exames de imagem das mamas
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            Conhecer a finalidade dos exames e esclarecer suas dúvidas é importante para vivenciar cada etapa da investigação com mais tranquilidade.
+          </p>
+        </div>
+
+        <div class="space-y-3 mb-10">
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 1 ? null : 1" :aria-expanded="openItem === 1" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Qual a diferença entre ultrassom de mama e mamografia?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 1 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 1" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              A mamografia utiliza raios X em baixa dose e desempenha um papel importante no rastreamento do câncer de mama. O ultrassom utiliza ondas sonoras e auxilia na avaliação de nódulos, cistos e outras alterações mamárias. Os exames podem ser complementares, conforme indicação médica.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 2 ? null : 2" :aria-expanded="openItem === 2" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">O que o ultrassom de mama pode detectar?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 2 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 2" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              A ultrassonografia mamária pode identificar e caracterizar nódulos, cistos e outras alterações dos tecidos mamários, além de complementar a avaliação de achados identificados em exames anteriores. Alguns achados podem exigir investigação adicional.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 3 ? null : 3" :aria-expanded="openItem === 3" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Quando a ressonância magnética das mamas é indicada?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 3 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 3" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              A ressonância pode ser indicada na investigação complementar de alterações mamárias, no rastreamento de pacientes de alto risco e no planejamento ou acompanhamento de determinados tratamentos. Sua indicação depende da história clínica e das necessidades de cada paciente.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 4 ? null : 4" :aria-expanded="openItem === 4" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">A ressonância magnética das mamas precisa de contraste?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 4 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 4" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Na maioria dos protocolos destinados à investigação de tumores mamários, utiliza-se contraste intravenoso. Em outras situações, como determinados exames para avaliação da integridade de implantes, o contraste pode não ser necessário. O protocolo depende da finalidade do exame.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 5 ? null : 5" :aria-expanded="openItem === 5" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">O ultrassom de mama pode detectar câncer de mama?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 5 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 5" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              O ultrassom pode identificar alterações com características suspeitas, contribuindo para a investigação diagnóstica. Entretanto, nem todas as lesões são visíveis nesse exame, e a confirmação de câncer geralmente depende de uma biópsia com análise do tecido.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 6 ? null : 6" :aria-expanded="openItem === 6" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">É necessário algum preparo para fazer ultrassom ou ressonância das mamas?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 6 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 6" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              O ultrassom de mama geralmente não exige preparo específico. Para a ressonância, as orientações dependem do protocolo, do uso de contraste e das condições clínicas da paciente. Informe à equipe se possui implantes, dispositivos médicos, possibilidade de gestação ou doença renal. Sempre que possível, apresente os exames anteriores.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 7 ? null : 7" :aria-expanded="openItem === 7" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Onde fazer ultrassom de mama e ressonância magnética das mamas em Salvador?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 7 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 7" x-cloak class="px-6 pb-5 text-sm text-[#4A4642] space-y-2">
+              <p>
+                A Dra. Rafaela Argones atua em diagnóstico por imagem da mulher em Salvador, com atendimento na Alpha Clínica de Imagem, em Alphaville I, e atuação em ressonância magnética nos hospitais Aliança Star, Cardiopulmonar, São Rafael e Aeroporto.
+              </p>
+              <p>
+                Para informações sobre disponibilidade de cada exame, locais de realização, preparo e agendamento, entre em contato pelo <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">WhatsApp (71) 98421-4495</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <p class="text-sm text-[#4A4642] mb-4">Precisa de informações sobre seus exames ou orientações para o agendamento?</p>
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Entre em contato</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 08 — CTA FINAL -->
+    <section id="agendamento-saude-mamaria" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="eyebrow-label mb-3">CIÊNCIA, PRECISÃO E SENSIBILIDADE</span>
+        <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+          Cuidar da saúde das suas mamas também é uma forma de cuidar de você.
+        </h2>
+        <p class="text-[15px] text-[#4A4642] mb-5">
+          Cada mulher merece uma avaliação que respeite sua história, suas necessidades e suas particularidades. Meu compromisso é contribuir para o cuidado com a sua saúde por meio de uma investigação por imagem criteriosa, individualizada e acolhedora.
+        </p>
+        <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic mb-7">
+          Conhecimento científico e sensibilidade em cada etapa do seu cuidado.
+        </p>
+        <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive mb-4">Agende seu exame</a>
+        <p class="text-xs text-[#736D66]">Atendimento mediante agendamento em Salvador – BA.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ GLOBAL -->
+  <footer class="bg-[#EFECE6] border-t border-[#E5DFD7] pt-14 pb-8 text-sm text-[#4A4642]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-8 pb-10 border-b border-[#E5DFD7]">
+        <div>
+          <p class="font-serif-editorial text-xl font-medium text-[#4A2C2A] mb-2">Dra. Rafaela Argones</p>
+          <p class="text-xs leading-relaxed mb-3">
+            Médica radiologista em Salvador, com atuação dedicada ao diagnóstico por imagem da mulher, endometriose, infertilidade feminina, tumores ginecológicos e saúde mamária.
+          </p>
+          <p class="text-xs font-semibold tracking-wider text-[#2C2A29]">CRM-BA 18659 | RQE 10528</p>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Navegação</p>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/" class="hover:text-[#4A2C2A]">Início</a></li>
+            <li><a href="/#sobre" class="hover:text-[#4A2C2A]">Quem sou</a></li>
+            <li><a href="/#areas-de-atuacao" class="hover:text-[#4A2C2A]">Áreas de atuação</a></li>
+            <li><a href="/#faq" class="hover:text-[#4A2C2A]">Dúvidas frequentes</a></li>
+            <li><a href="/#onde-me-encontrar" class="hover:text-[#4A2C2A]">Onde me encontrar</a></li>
+            <li><a href="/endometriose/" class="hover:text-[#4A2C2A]">Endometriose</a></li>
+            <li><a href="/saude-mamaria/" class="hover:text-[#4A2C2A]">Saúde Mamária</a></li>
+            <li><a href="/saude-ginecologica-reprodutiva/" class="hover:text-[#4A2C2A]">Saúde Ginecológica e Reprodutiva</a></li>
+            <li><a href="/segunda-leitura-de-laudos/" class="hover:text-[#4A2C2A]">Segunda Leitura de Laudos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Redes sociais</p>
+          <div class="flex flex-col gap-2.5 text-xs">
+            <a href="https://www.instagram.com/rafaelaargones/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1.5 rounded-full border border-[#D6CEC3] hover:border-[#6E2E3A] w-fit">
+              Instagram: @rafaelaargones
+            </a>
+            <a href="https://br.linkedin.com/in/rafaela-argones-23643147" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1.5 rounded-full border border-[#D6CEC3] hover:border-[#6E2E3A] w-fit">
+              LinkedIn: Rafaela Argones
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Contato</p>
+          <p class="text-xs font-semibold text-[#2C2A29] mb-1">Alpha Clínica de Imagem</p>
+          <p class="text-xs leading-relaxed mb-2">
+            Av. Luís Viana Filho, 7416, Ed. Alpha Medical Center, sala 504, Alphaville I, Salvador – BA, CEP 41730-101.
+          </p>
+          <p class="text-xs mb-2">
+            WhatsApp: <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">(71) 98421-4495</a>
+          </p>
+          <p class="text-xs leading-relaxed">
+            Horário de atendimento:<br>
+            Segunda a sexta-feira, das 8h às 18h.<br>
+            Atendimento mediante agendamento.
+          </p>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Locais de atuação</p>
+          <ul class="space-y-1.5 text-xs">
+            <li>Alpha Clínica de Imagem</li>
+            <li>Hospital Aliança Star</li>
+            <li>Hospital Cardiopulmonar</li>
+            <li>Hospital São Rafael</li>
+            <li>Hospital Aeroporto</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-[#736D66] space-y-1.5">
+        <p>As informações disponibilizadas neste site possuem caráter informativo e não substituem a avaliação médica individualizada.</p>
+        <p>© 2026 Dra. Rafaela Argones. Todos os direitos reservados.</p>
+        <p>Política de Privacidade · Desenvolvido por <strong>Axtra Venture</strong>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Agendar atendimento pelo WhatsApp">
+    <span>WhatsApp · Agendar</span>
+  </a>
+
+  <script src="/assets/js/script.js"></script>
+</body>
+</html>

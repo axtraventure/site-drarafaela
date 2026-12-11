@@ -1,0 +1,7 @@
+# robots.txt — Dra. Rafaela Argones
+# PENDÊNCIA DE PUBLICAÇÃO: substituir [DOMINIO_OFICIAL] pelo domínio definitivo antes do deploy em produção.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://[DOMINIO_OFICIAL]/sitemap.xml

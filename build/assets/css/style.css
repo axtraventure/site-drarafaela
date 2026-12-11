@@ -1,0 +1,284 @@
+/* ==========================================================================
+   Dra. Rafaela Argones — Editorial Medical Design System
+   Baseado em /05-blueprint/blueprint.md
+   ========================================================================== */
+
+:root {
+  --bg-cream: #FAF8F5;
+  --bg-sand: #EFECE6;
+  --bg-white: #FFFFFF;
+  --accent-olive: #4A533E;
+  --accent-olive-hover: #3B4331;
+  --accent-burgundy: #6E2E3A;
+  --text-heading: #4A2C2A;
+  --text-subheading: #2C2A29;
+  --text-body: #4A4642;
+  --text-muted: #736D66;
+  --border-subtle: #E5DFD7;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-body);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-editorial {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
+/* Headings */
+.heading-editorial {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  color: var(--text-heading);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.subheading-editorial {
+  color: var(--text-subheading);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* Eyebrow label with thin horizontal dash */
+.eyebrow-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.eyebrow-label::before {
+  content: "";
+  display: inline-block;
+  width: 1.25rem;
+  height: 1px;
+  background-color: var(--accent-burgundy);
+  opacity: 0.55;
+}
+
+/* Surface helpers */
+.bg-cream {
+  background-color: var(--bg-cream);
+}
+
+.bg-sand {
+  background-color: var(--bg-sand);
+}
+
+.border-subtle {
+  border-color: var(--border-subtle);
+}
+
+/* Editorial Cards */
+.editorial-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(74, 44, 42, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.editorial-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(74, 44, 42, 0.08);
+  border-color: #D6CEC3;
+}
+
+/* Pill / Check items */
+.editorial-pill-item {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 0.875rem 1.125rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.editorial-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background-color: var(--accent-burgundy);
+  flex-shrink: 0;
+  margin-top: 0.5rem;
+}
+
+/* Primary & Secondary Buttons */
+.btn-olive {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--accent-olive);
+  color: #FFFFFF;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  padding: 0.8125rem 1.5rem;
+  border-radius: 5px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  text-decoration: none;
+}
+
+.btn-olive:hover {
+  background-color: var(--accent-olive-hover);
+}
+
+.btn-olive:focus-visible {
+  outline: 2px solid var(--accent-burgundy);
+  outline-offset: 2px;
+}
+
+.btn-outline-editorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: var(--text-heading);
+  border: 1px solid #C8BFB3;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.78rem 1.4rem;
+  border-radius: 5px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  text-decoration: none;
+}
+
+.btn-outline-editorial:hover {
+  border-color: var(--accent-olive);
+  background-color: rgba(74, 83, 62, 0.05);
+}
+
+/* Header & Navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: rgba(250, 248, 245, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-link {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--text-body);
+  padding: 0.375rem 0;
+  position: relative;
+  transition: color 0.2s ease;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: var(--text-heading);
+}
+
+.nav-link.is-active {
+  color: var(--text-heading);
+  font-weight: 600;
+}
+
+.nav-link.is-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1.5px;
+  background-color: var(--accent-burgundy);
+}
+
+/* Image Placeholders (while real client photography is pending) */
+.img-placeholder {
+  background: linear-gradient(135deg, #EAE4DC 0%, #F4F0EA 100%);
+  border: 1px dashed #CFC6BA;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--text-muted);
+}
+
+.img-placeholder-badge {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-burgundy);
+  margin-bottom: 0.375rem;
+}
+
+.img-placeholder-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  max-width: 26ch;
+  line-height: 1.45;
+}
+
+/* Inline contextual links inside copy */
+.inline-link {
+  color: var(--accent-burgundy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color 0.2s ease;
+}
+
+.inline-link:hover {
+  color: var(--accent-olive);
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--accent-olive);
+  color: #FFFFFF;
+  padding: 0.75rem 1.125rem;
+  border-radius: 9999px;
+  box-shadow: 0 8px 24px rgba(44, 42, 41, 0.18);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  background-color: var(--accent-olive-hover);
+  transform: translateY(-2px);
+}
+
+.whatsapp-float:focus-visible {
+  outline: 2px solid var(--accent-burgundy);
+  outline-offset: 3px;
+}
+
+/* Alpine cloak */
+[x-cloak] {
+  display: none !important;
+}

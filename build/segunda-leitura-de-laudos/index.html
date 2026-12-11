@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segunda Leitura de Laudos em Salvador | Dra. Rafaela Argones</title>
+  <meta name="description" content="Segunda opinião em radiologia e revisão de exames de imagem da mulher em Salvador com a Dra. Rafaela Argones. Solicite sua avaliação.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Segunda Leitura de Laudos em Salvador | Dra. Rafaela Argones">
+  <meta property="og:description" content="Segunda opinião em radiologia e revisão de exames de imagem da mulher em Salvador com a Dra. Rafaela Argones. Solicite sua avaliação.">
+  <!-- Canonical e og:image pendentes de definição do domínio oficial e envio dos assets -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body x-data="{ mobileMenuOpen: false }">
+
+  <!-- HEADER GLOBAL -->
+  <header class="site-header">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <a href="/" class="flex items-center gap-3 shrink-0" aria-label="Dra. Rafaela Argones — Página Inicial" data-placeholder="/assets/img/logo.png">
+          <span class="w-10 h-10 rounded-full border border-[#6E2E3A]/40 flex items-center justify-center font-serif-editorial text-lg font-semibold text-[#6E2E3A]">RA</span>
+          <span class="hidden sm:flex flex-col leading-tight">
+            <span class="font-serif-editorial text-lg font-medium text-[#4A2C2A]">Dra. Rafaela Argones</span>
+            <span class="text-[11px] uppercase tracking-[0.12em] text-[#736D66]">Radiologia da Mulher</span>
+          </span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Menu principal">
+          <a href="/" class="nav-link">Início</a>
+          <a href="/endometriose/" class="nav-link">Endometriose</a>
+          <a href="/saude-mamaria/" class="nav-link">Saúde Mamária</a>
+          <a href="/saude-ginecologica-reprodutiva/" class="nav-link">Saúde Ginecológica e Reprodutiva</a>
+          <a href="/segunda-leitura-de-laudos/" class="nav-link is-active" aria-current="page">Segunda Leitura de Laudos</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive hidden sm:inline-flex">Agende seu exame</a>
+          <button type="button" @click="mobileMenuOpen = !mobileMenuOpen" :aria-expanded="mobileMenuOpen" aria-controls="mobile-menu" class="lg:hidden p-2 rounded border border-[#E5DFD7] text-[#4A2C2A]" aria-label="Abrir menu de navegação">
+            <span class="sr-only">Menu</span>
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              <path x-show="mobileMenuOpen" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" x-show="mobileMenuOpen" x-cloak x-transition class="lg:hidden bg-[#FAF8F5] border-t border-[#E5DFD7]">
+      <nav class="max-w-6xl mx-auto px-4 py-5 flex flex-col gap-3" aria-label="Menu principal móvel">
+        <a href="/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Início</a>
+        <a href="/endometriose/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Endometriose</a>
+        <a href="/saude-mamaria/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Saúde Mamária</a>
+        <a href="/saude-ginecologica-reprodutiva/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Saúde Ginecológica e Reprodutiva</a>
+        <a href="/segunda-leitura-de-laudos/" class="py-2 text-sm font-semibold text-[#4A2C2A]" aria-current="page" @click="mobileMenuOpen = false">Segunda Leitura de Laudos</a>
+        <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive mt-2 w-full text-center">Agende seu exame</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SEÇÃO 01 — HERO -->
+    <section id="inicio" class="bg-sand relative overflow-hidden py-10 lg:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Breadcrumb" class="mb-6 text-xs text-[#736D66]">
+          <ol class="flex items-center gap-2">
+            <li><a href="/" class="hover:text-[#4A2C2A] underline underline-offset-2">Início</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="text-[#4A2C2A] font-medium">Segunda Leitura de Laudos</li>
+          </ol>
+        </nav>
+
+        <div class="grid lg:grid-cols-12 items-center gap-8 lg:gap-0">
+          <div class="lg:col-span-6 lg:z-10 bg-[#FAF8F5] border border-[#E5DFD7] rounded-lg p-7 sm:p-10 shadow-sm">
+            <span class="eyebrow-label mb-4">SEGUNDA LEITURA DE LAUDOS</span>
+            <h1 class="heading-editorial text-3xl sm:text-4xl lg:text-[2.55rem] mb-4">
+              Segunda Opinião em Radiologia e Revisão de Laudos em Salvador
+            </h1>
+            <div class="space-y-4 text-[15px] text-[#4A4642] mb-6">
+              <p>
+                Receber o resultado de um exame de imagem pode despertar dúvidas e a necessidade de compreender melhor os achados apresentados.
+              </p>
+              <p>
+                Por meio da segunda leitura de exames de imagem, ofereço uma avaliação complementar voltada à saúde da mulher, unindo conhecimento especializado, atenção aos detalhes e sensibilidade para contribuir na sua busca por respostas.
+              </p>
+            </div>
+            <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Solicite sua avaliação</a>
+          </div>
+
+          <div class="lg:col-span-7 lg:-ml-12">
+            <div class="img-placeholder min-h-[320px] sm:min-h-[420px] lg:min-h-[480px] w-full" role="img" aria-label="Placeholder para imagem da Hero da página Segunda Leitura de Laudos">
+              <span class="img-placeholder-badge">Placeholder — Hero Segunda Leitura</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/hero-segunda-leitura.webp</code><br>Sugestão: 1200 × 850 px</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 02 — O QUE É A SEGUNDA LEITURA -->
+    <section id="segunda-leitura" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <article class="editorial-card p-7 sm:p-10">
+          <div class="grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-5">
+              <div class="img-placeholder aspect-[4/3] w-full" role="img" aria-label="Placeholder para imagem explicativa sobre segunda leitura de laudos">
+                <span class="img-placeholder-badge">Placeholder — O Que É</span>
+                <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/segunda-leitura-conceito.webp</code><br>Sugestão: 800 × 600 px</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <span class="eyebrow-label mb-3">UMA AVALIAÇÃO COMPLEMENTAR</span>
+              <h2 class="heading-editorial text-3xl sm:text-[2.1rem] mb-4">
+                O que é a segunda leitura de laudos e exames de imagem?
+              </h2>
+              <div class="space-y-4 text-[15px] text-[#4A4642] mb-5">
+                <p>
+                  A segunda leitura de exames de imagem consiste na reavaliação das imagens de um exame previamente realizado, considerando os achados apresentados, o laudo original e as informações clínicas disponíveis.
+                </p>
+                <p>
+                  Essa avaliação permite uma nova interpretação médica, direcionada às particularidades de cada caso, podendo contribuir para o esclarecimento de dúvidas diagnósticas e fornecer informações complementares à equipe médica responsável pelo acompanhamento da paciente.
+                </p>
+                <p>
+                  Na radiologia da mulher, a segunda leitura pode ser especialmente relevante em investigações relacionadas à endometriose, infertilidade feminina, tumores ginecológicos e alterações mamárias.
+                </p>
+              </div>
+              <p class="font-serif-editorial text-xl sm:text-2xl text-[#4A2C2A] italic">
+                Uma nova perspectiva sobre as imagens, considerando a história e as necessidades de cada mulher.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 03 — INDICAÇÕES -->
+    <section id="indicacoes" class="bg-sand py-16 lg:py-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="eyebrow-label mb-3">COMPREENDENDO SEUS EXAMES</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Em quais situações a segunda leitura de laudos pode ser indicada?
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            A segunda opinião em diagnóstico por imagem pode ser considerada em diferentes momentos da investigação médica, especialmente quando existe a necessidade de uma análise complementar dos achados ou de uma interpretação direcionada a determinada condição clínica.
+          </p>
+        </div>
+
+        <h3 class="subheading-editorial text-xl mb-5">Situações em que a reavaliação pode contribuir</h3>
+        <ul class="grid sm:grid-cols-2 gap-4 mb-6">
+          <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Dúvidas relacionadas aos resultados de exames anteriores.</span></li>
+          <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Achados de imagem inconclusivos ou que necessitam de esclarecimento.</span></li>
+          <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Persistência de sintomas que precisam ser investigados.</span></li>
+          <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Necessidade de avaliação direcionada à pesquisa de endometriose.</span></li>
+          <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Investigação de alterações mamárias ou ginecológicas complexas.</span></li>
+          <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Avaliação complementar antes do planejamento de uma cirurgia.</span></li>
+          <li class="editorial-pill-item sm:col-span-2"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Solicitação de uma segunda opinião pelo médico responsável pelo acompanhamento.</span></li>
+        </ul>
+
+        <p class="text-sm text-[#4A4642]">
+          Buscar uma segunda opinião não significa necessariamente que exista um erro no exame anterior. Trata-se de uma possibilidade de avaliação complementar, respeitando a autonomia dos profissionais envolvidos e as necessidades da paciente.
+        </p>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 04 — ÁREAS DE AVALIAÇÃO -->
+    <section id="areas-de-avaliacao" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="eyebrow-label mb-3">RADIOLOGIA DA MULHER</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Revisão especializada de exames de imagem da saúde feminina
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            A segunda leitura é direcionada às particularidades do diagnóstico por imagem da mulher, considerando a qualidade das imagens disponíveis, a finalidade do exame e o contexto clínico de cada paciente.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 mb-10">
+          <a href="/endometriose/" class="editorial-card editorial-card-interactive p-7 block">
+            <h3 class="subheading-editorial text-lg mb-2">01 — Endometriose</h3>
+            <p class="text-sm text-[#4A4642]">
+              Reavaliação de exames de imagem voltados à investigação de endometriose, considerando a localização, a extensão e as características das possíveis lesões.
+            </p>
+          </a>
+
+          <a href="/saude-mamaria/" class="editorial-card editorial-card-interactive p-7 block">
+            <h3 class="subheading-editorial text-lg mb-2">02 — Saúde mamária</h3>
+            <p class="text-sm text-[#4A4642]">
+              Avaliação complementar de exames de imagem das mamas, contribuindo para a interpretação de achados e alterações mamárias.
+            </p>
+          </a>
+
+          <a href="/saude-ginecologica-reprodutiva/" class="editorial-card editorial-card-interactive p-7 block">
+            <h3 class="subheading-editorial text-lg mb-2">03 — Infertilidade feminina</h3>
+            <p class="text-sm text-[#4A4642]">
+              Análise complementar de exames relacionados à investigação de alterações anatômicas e ginecológicas que podem interferir na saúde reprodutiva.
+            </p>
+          </a>
+
+          <a href="/saude-ginecologica-reprodutiva/" class="editorial-card editorial-card-interactive p-7 block">
+            <h3 class="subheading-editorial text-lg mb-2">04 — Tumores ginecológicos</h3>
+            <p class="text-sm text-[#4A4642]">
+              Reavaliação de imagens relacionadas à investigação de lesões ginecológicas, considerando suas características e relações com as estruturas adjacentes.
+            </p>
+          </a>
+        </div>
+
+        <div class="editorial-card p-7 sm:p-9 max-w-4xl mx-auto">
+          <h3 class="subheading-editorial text-lg mb-3">Quais exames podem ser reavaliados?</h3>
+          <div class="space-y-3 text-sm text-[#4A4642] mb-6">
+            <p>
+              A ressonância magnética é um dos métodos que permitem uma nova interpretação das imagens previamente adquiridas, desde que o material disponível apresente qualidade técnica adequada.
+            </p>
+            <p>
+              No caso da ultrassonografia, por se tratar de um exame dinâmico que depende da avaliação em tempo real, pode ser necessária a realização de um novo exame. A possibilidade de reavaliação deve ser analisada individualmente.
+            </p>
+          </div>
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Consulte a possibilidade de revisão do seu exame</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 05 — COMO FUNCIONA -->
+    <section id="como-funciona" class="bg-sand py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="eyebrow-label mb-3">ETAPAS DO ATENDIMENTO</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Como solicitar uma segunda opinião sobre seu exame de imagem?
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            A avaliação complementar considera as imagens disponíveis, a história clínica e as necessidades específicas de cada caso.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
+          <div class="editorial-card p-6">
+            <h3 class="subheading-editorial text-base mb-2">01 — Entre em contato</h3>
+            <p class="text-sm text-[#4A4642]">Solicite informações sobre a segunda leitura de exames e receba orientações sobre a possibilidade de atendimento.</p>
+          </div>
+          <div class="editorial-card p-6">
+            <h3 class="subheading-editorial text-base mb-2">02 — Organize seus exames anteriores</h3>
+            <p class="text-sm text-[#4A4642]">Reúna as imagens originais, os laudos e as informações clínicas relevantes para a avaliação. A equipe orientará sobre a forma adequada de disponibilizar esse material.</p>
+          </div>
+          <div class="editorial-card p-6">
+            <h3 class="subheading-editorial text-base mb-2">03 — Avaliação especializada das imagens</h3>
+            <p class="text-sm text-[#4A4642]">As imagens são analisadas de maneira criteriosa, considerando a qualidade técnica do exame, os achados disponíveis e o contexto clínico.</p>
+          </div>
+          <div class="editorial-card p-6">
+            <h3 class="subheading-editorial text-base mb-2">04 — Segunda opinião médica</h3>
+            <p class="text-sm text-[#4A4642]">Quando tecnicamente possível, a reavaliação fornece uma interpretação médica complementar, que poderá contribuir para as decisões do profissional responsável pelo seu acompanhamento.</p>
+          </div>
+        </div>
+
+        <div class="editorial-card p-7 sm:p-9 max-w-4xl mx-auto">
+          <h3 class="subheading-editorial text-lg mb-4">Quais documentos devo apresentar?</h3>
+          <ul class="grid sm:grid-cols-2 gap-3 text-sm text-[#4A4642] mb-5">
+            <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Imagens originais e completas do exame, preferencialmente em formato digital (DICOM).</span></li>
+            <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Laudo médico do exame realizado, quando disponível.</span></li>
+            <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Exames anteriores relacionados à investigação.</span></li>
+            <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Solicitação ou encaminhamento médico, quando houver.</span></li>
+            <li class="editorial-pill-item sm:col-span-2"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Informações clínicas relevantes para a avaliação.</span></li>
+          </ul>
+          <p class="text-sm text-[#4A4642] mb-6">
+            O acesso às imagens originais é fundamental para uma reavaliação adequada. O laudo escrito, isoladamente, pode não fornecer informações suficientes para uma segunda interpretação radiológica.
+          </p>
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Solicite orientações para sua avaliação</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 06 — ABORDAGEM PROFISSIONAL -->
+    <section id="abordagem" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5">
+            <div class="img-placeholder aspect-[4/5] w-full max-w-md mx-auto" role="img" aria-label="Placeholder para imagem da seção de abordagem profissional">
+              <span class="img-placeholder-badge">Placeholder — Abordagem</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/segunda-leitura-abordagem.webp</code><br>Sugestão: 600 × 750 px</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <span class="eyebrow-label mb-3">UM OLHAR ALÉM DAS IMAGENS</span>
+            <h2 class="heading-editorial text-3xl sm:text-4xl mb-5">
+              Conhecimento especializado e atenção aos detalhes na interpretação dos seus exames
+            </h2>
+            <div class="space-y-4 text-[15px] text-[#4A4642] mb-6">
+              <p>
+                A interpretação de um exame de imagem exige conhecimento técnico, experiência, atualização científica e atenção às particularidades de cada condição clínica.
+              </p>
+              <p>
+                Acredito que a segunda leitura representa mais do que uma nova análise das imagens. É também uma oportunidade de compreender as dúvidas da paciente, considerar sua história e contribuir para uma investigação médica mais detalhada.
+              </p>
+              <p>
+                Minha atuação dedicada à radiologia da mulher permite direcionar essa avaliação às particularidades da saúde feminina, sempre com responsabilidade, ética e respeito à individualidade de cada paciente.
+              </p>
+            </div>
+
+            <h3 class="subheading-editorial text-lg mb-3">O que orienta minha avaliação</h3>
+            <ul class="grid sm:grid-cols-2 gap-2.5 text-sm text-[#4A4642] mb-6">
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Conhecimento especializado em Radiologia e Diagnóstico por Imagem.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Atuação dedicada à saúde da mulher.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Interpretação criteriosa das imagens disponíveis.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Análise individualizada do contexto clínico.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Medicina baseada em evidências científicas.</span></li>
+              <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Ética, responsabilidade e respeito à paciente.</span></li>
+            </ul>
+
+            <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic mb-6">
+              Mais do que interpretar imagens, meu compromisso é contribuir para que cada mulher compreenda melhor sua saúde.
+            </p>
+            <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende sua avaliação</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 07 — FAQ -->
+    <section id="faq" class="bg-sand py-16 lg:py-24" x-data="{ openItem: 1 }">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="eyebrow-label mb-3">PERGUNTAS FREQUENTES</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Dúvidas sobre segunda opinião e revisão de exames de imagem
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            Entenda como funciona a avaliação complementar e esclareça suas principais dúvidas antes do atendimento.
+          </p>
+        </div>
+
+        <div class="space-y-3 mb-10">
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 1 ? null : 1" :aria-expanded="openItem === 1" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">O que é a segunda leitura de um laudo de exame de imagem?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 1 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 1" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              A segunda leitura consiste na reavaliação das imagens de um exame previamente realizado por outro profissional. Seu objetivo é oferecer uma interpretação médica complementar, considerando os achados disponíveis, a história clínica e a finalidade da investigação.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 2 ? null : 2" :aria-expanded="openItem === 2" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Quando devo solicitar uma segunda opinião sobre meu exame?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 2 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 2" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              A segunda opinião pode ser considerada diante de dúvidas sobre os resultados, achados inconclusivos, sintomas persistentes, condições clínicas complexas ou quando o médico responsável solicita uma avaliação complementar.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 3 ? null : 3" :aria-expanded="openItem === 3" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Preciso repetir a ressonância magnética para solicitar uma segunda leitura?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 3 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 3" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Não necessariamente. Quando as imagens originais estão completas e apresentam qualidade técnica adequada, pode ser possível realizar uma nova interpretação sem repetir o exame. Em determinadas situações, entretanto, um novo exame ou protocolo complementar pode ser necessário.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 4 ? null : 4" :aria-expanded="openItem === 4" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Posso solicitar a revisão de um exame realizado em outra clínica ou hospital?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 4 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 4" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Sim. Exames realizados em outras instituições podem ser considerados para uma segunda leitura, desde que as imagens estejam disponíveis e sejam tecnicamente adequadas para a reavaliação médica.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 5 ? null : 5" :aria-expanded="openItem === 5" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">É possível revisar um ultrassom para pesquisa de endometriose?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 5 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 5" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              A ultrassonografia é um exame dinâmico, cuja interpretação depende da avaliação realizada em tempo real e de manobras específicas. Por isso, as imagens estáticas de um ultrassom anterior podem ser insuficientes para uma nova interpretação, sendo necessário realizar um novo exame em determinadas situações.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 6 ? null : 6" :aria-expanded="openItem === 6" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Quais documentos preciso apresentar para uma segunda leitura de laudos?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 6 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 6" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              É importante disponibilizar as imagens originais e completas do exame, preferencialmente em formato digital DICOM, além do laudo anterior, quando disponível, de outros exames relevantes e das informações clínicas relacionadas à investigação. A equipe orientará sobre os materiais necessários.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 7 ? null : 7" :aria-expanded="openItem === 7" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Onde solicitar uma segunda opinião em radiologia em Salvador?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 7 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 7" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              A Dra. Rafaela Argones oferece avaliação complementar de exames de imagem relacionados à saúde da mulher. Para informações sobre disponibilidade, exames elegíveis, modalidade de atendimento e agendamento, entre em contato pelo <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">WhatsApp (71) 98421-4495</a>.
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <p class="text-sm text-[#4A4642] mb-4">Tem dúvidas sobre a possibilidade de uma segunda leitura do seu exame?</p>
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Entre em contato</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 08 — CTA FINAL -->
+    <section id="contato" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="eyebrow-label mb-3">CONHECIMENTO, PRECISÃO E ACOLHIMENTO</span>
+        <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+          Quando existem dúvidas, sua saúde merece atenção e um olhar cuidadoso.
+        </h2>
+        <p class="text-[15px] text-[#4A4642] mb-5">
+          Compreender os resultados dos seus exames é uma parte importante do cuidado com a sua saúde. Por meio de uma avaliação especializada, meu compromisso é contribuir para essa compreensão com conhecimento científico, responsabilidade e sensibilidade.
+        </p>
+        <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic mb-7">
+          Estou aqui para acolher suas dúvidas e contribuir na sua busca por respostas.
+        </p>
+        <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive mb-4">Solicite sua avaliação</a>
+        <p class="text-xs text-[#736D66]">Atendimento mediante agendamento em Salvador – BA.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ GLOBAL -->
+  <footer class="bg-[#EFECE6] border-t border-[#E5DFD7] pt-14 pb-8 text-sm text-[#4A4642]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-8 pb-10 border-b border-[#E5DFD7]">
+        <div>
+          <p class="font-serif-editorial text-xl font-medium text-[#4A2C2A] mb-2">Dra. Rafaela Argones</p>
+          <p class="text-xs leading-relaxed mb-3">
+            Médica radiologista em Salvador, com atuação dedicada ao diagnóstico por imagem da mulher, endometriose, infertilidade feminina, tumores ginecológicos e saúde mamária.
+          </p>
+          <p class="text-xs font-semibold tracking-wider text-[#2C2A29]">CRM-BA 18659 | RQE 10528</p>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Navegação</p>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/" class="hover:text-[#4A2C2A]">Início</a></li>
+            <li><a href="/#sobre" class="hover:text-[#4A2C2A]">Quem sou</a></li>
+            <li><a href="/#areas-de-atuacao" class="hover:text-[#4A2C2A]">Áreas de atuação</a></li>
+            <li><a href="/#faq" class="hover:text-[#4A2C2A]">Dúvidas frequentes</a></li>
+            <li><a href="/#onde-me-encontrar" class="hover:text-[#4A2C2A]">Onde me encontrar</a></li>
+            <li><a href="/endometriose/" class="hover:text-[#4A2C2A]">Endometriose</a></li>
+            <li><a href="/saude-mamaria/" class="hover:text-[#4A2C2A]">Saúde Mamária</a></li>
+            <li><a href="/saude-ginecologica-reprodutiva/" class="hover:text-[#4A2C2A]">Saúde Ginecológica e Reprodutiva</a></li>
+            <li><a href="/segunda-leitura-de-laudos/" class="hover:text-[#4A2C2A]">Segunda Leitura de Laudos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Redes sociais</p>
+          <div class="flex flex-col gap-2.5 text-xs">
+            <a href="https://www.instagram.com/rafaelaargones/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1.5 rounded-full border border-[#D6CEC3] hover:border-[#6E2E3A] w-fit">
+              Instagram: @rafaelaargones
+            </a>
+            <a href="https://br.linkedin.com/in/rafaela-argones-23643147" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1.5 rounded-full border border-[#D6CEC3] hover:border-[#6E2E3A] w-fit">
+              LinkedIn: Rafaela Argones
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Contato</p>
+          <p class="text-xs font-semibold text-[#2C2A29] mb-1">Alpha Clínica de Imagem</p>
+          <p class="text-xs leading-relaxed mb-2">
+            Av. Luís Viana Filho, 7416, Ed. Alpha Medical Center, sala 504, Alphaville I, Salvador – BA, CEP 41730-101.
+          </p>
+          <p class="text-xs mb-2">
+            WhatsApp: <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">(71) 98421-4495</a>
+          </p>
+          <p class="text-xs leading-relaxed">
+            Horário de atendimento:<br>
+            Segunda a sexta-feira, das 8h às 18h.<br>
+            Atendimento mediante agendamento.
+          </p>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Locais de atuação</p>
+          <ul class="space-y-1.5 text-xs">
+            <li>Alpha Clínica de Imagem</li>
+            <li>Hospital Aliança Star</li>
+            <li>Hospital Cardiopulmonar</li>
+            <li>Hospital São Rafael</li>
+            <li>Hospital Aeroporto</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-[#736D66] space-y-1.5">
+        <p>As informações disponibilizadas neste site possuem caráter informativo e não substituem a avaliação médica individualizada.</p>
+        <p>© 2026 Dra. Rafaela Argones. Todos os direitos reservados.</p>
+        <p>Política de Privacidade · Desenvolvido por <strong>Axtra Venture</strong>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Agendar atendimento pelo WhatsApp">
+    <span>WhatsApp · Agendar</span>
+  </a>
+
+  <script src="/assets/js/script.js"></script>
+</body>
+</html>

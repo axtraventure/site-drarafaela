@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exames para Endometriose em Salvador | Dra. Rafaela Argones</title>
+  <meta name="description" content="Avaliação especializada por imagem da endometriose em Salvador, com ultrassonografia para pesquisa e mapeamento e ressonância magnética de pelve.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Exames para Endometriose em Salvador | Dra. Rafaela Argones">
+  <meta property="og:description" content="Avaliação especializada por imagem da endometriose em Salvador, com ultrassonografia para pesquisa e mapeamento e ressonância magnética de pelve.">
+  <!-- Canonical e og:image pendentes de definição do domínio oficial e envio dos assets -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body x-data="{ mobileMenuOpen: false }">
+
+  <!-- HEADER GLOBAL -->
+  <header class="site-header">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <a href="/" class="flex items-center gap-3 shrink-0" aria-label="Dra. Rafaela Argones — Página Inicial" data-placeholder="/assets/img/logo.png">
+          <span class="w-10 h-10 rounded-full border border-[#6E2E3A]/40 flex items-center justify-center font-serif-editorial text-lg font-semibold text-[#6E2E3A]">RA</span>
+          <span class="hidden sm:flex flex-col leading-tight">
+            <span class="font-serif-editorial text-lg font-medium text-[#4A2C2A]">Dra. Rafaela Argones</span>
+            <span class="text-[11px] uppercase tracking-[0.12em] text-[#736D66]">Radiologia da Mulher</span>
+          </span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Menu principal">
+          <a href="/" class="nav-link">Início</a>
+          <a href="/endometriose/" class="nav-link is-active" aria-current="page">Endometriose</a>
+          <a href="/saude-mamaria/" class="nav-link">Saúde Mamária</a>
+          <a href="/saude-ginecologica-reprodutiva/" class="nav-link">Saúde Ginecológica e Reprodutiva</a>
+          <a href="/segunda-leitura-de-laudos/" class="nav-link">Segunda Leitura de Laudos</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive hidden sm:inline-flex">Agende seu exame</a>
+          <button type="button" @click="mobileMenuOpen = !mobileMenuOpen" :aria-expanded="mobileMenuOpen" aria-controls="mobile-menu" class="lg:hidden p-2 rounded border border-[#E5DFD7] text-[#4A2C2A]" aria-label="Abrir menu de navegação">
+            <span class="sr-only">Menu</span>
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              <path x-show="mobileMenuOpen" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" x-show="mobileMenuOpen" x-cloak x-transition class="lg:hidden bg-[#FAF8F5] border-t border-[#E5DFD7]">
+      <nav class="max-w-6xl mx-auto px-4 py-5 flex flex-col gap-3" aria-label="Menu principal móvel">
+        <a href="/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Início</a>
+        <a href="/endometriose/" class="py-2 text-sm font-semibold text-[#4A2C2A]" aria-current="page" @click="mobileMenuOpen = false">Endometriose</a>
+        <a href="/saude-mamaria/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Saúde Mamária</a>
+        <a href="/saude-ginecologica-reprodutiva/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Saúde Ginecológica e Reprodutiva</a>
+        <a href="/segunda-leitura-de-laudos/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Segunda Leitura de Laudos</a>
+        <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive mt-2 w-full text-center">Agende seu exame</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SEÇÃO 01 — HERO -->
+    <section id="hero-endometriose" class="bg-sand relative overflow-hidden py-10 lg:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Breadcrumb" class="mb-6 text-xs text-[#736D66]">
+          <ol class="flex items-center gap-2">
+            <li><a href="/" class="hover:text-[#4A2C2A] underline underline-offset-2">Início</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="text-[#4A2C2A] font-medium">Endometriose</li>
+          </ol>
+        </nav>
+
+        <div class="grid lg:grid-cols-12 items-center gap-8 lg:gap-0">
+          <div class="lg:col-span-6 lg:z-10 bg-[#FAF8F5] border border-[#E5DFD7] rounded-lg p-7 sm:p-10 shadow-sm">
+            <span class="eyebrow-label mb-4">ENDOMETRIOSE</span>
+            <h1 class="heading-editorial text-3xl sm:text-4xl lg:text-[2.55rem] mb-4">
+              Ultrassom e Ressonância Magnética para Endometriose em Salvador
+            </h1>
+            <div class="space-y-4 text-[15px] text-[#4A4642] mb-6">
+              <p>
+                Cólicas intensas, dores pélvicas persistentes, desconforto durante as relações sexuais e dificuldade para engravidar são sintomas que merecem atenção e uma investigação cuidadosa.
+              </p>
+              <p>
+                Com exames de imagem direcionados à pesquisa de endometriose, meu propósito é contribuir para a compreensão da sua saúde, oferecendo uma avaliação especializada que une conhecimento científico, precisão e sensibilidade, respeitando a história e a individualidade de cada mulher.
+              </p>
+            </div>
+            <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu exame</a>
+          </div>
+
+          <div class="lg:col-span-7 lg:-ml-12">
+            <div class="img-placeholder min-h-[320px] sm:min-h-[420px] lg:min-h-[480px] w-full" role="img" aria-label="Placeholder para imagem da Hero da página Endometriose">
+              <span class="img-placeholder-badge">Placeholder — Hero Endometriose</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/hero-endometriose.webp</code><br>Sugestão: 1200 × 850 px</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 02 — ENTENDA A ENDOMETRIOSE -->
+    <section id="investigacao-endometriose" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center mb-12">
+          <div class="lg:col-span-7">
+            <span class="eyebrow-label mb-3">ENTENDA A ENDOMETRIOSE</span>
+            <h2 class="heading-editorial text-3xl sm:text-4xl mb-5">
+              Endometriose: quando investigar os sintomas?
+            </h2>
+            <div class="space-y-4 text-[15px] text-[#4A4642]">
+              <p>
+                A endometriose é uma condição inflamatória crônica caracterizada pela presença de tecido semelhante ao endométrio fora do útero. Pode afetar diferentes estruturas da região pélvica, interferindo na saúde, na fertilidade e na qualidade de vida da mulher.
+              </p>
+              <p>
+                Os exames de imagem direcionados à pesquisa de endometriose desempenham um papel importante na investigação diagnóstica, auxiliando na identificação, localização e avaliação da extensão das possíveis lesões.
+              </p>
+            </div>
+          </div>
+          <div class="lg:col-span-5">
+            <div class="img-placeholder aspect-[4/3] w-full" role="img" aria-label="Placeholder para imagem ilustrativa sobre endometriose">
+              <span class="img-placeholder-badge">Placeholder — Entenda a Endometriose</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/endometriose-entenda.webp</code><br>Sugestão: 800 × 600 px</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subheading-editorial text-xl mb-5">Sintomas que merecem atenção</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Cólicas menstruais intensas.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Dores pélvicas persistentes.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Dor durante as relações sexuais.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Dificuldade para engravidar.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Dor ao evacuar durante a menstruação.</span></div>
+          <div class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span class="text-sm">Dor ao urinar durante o período menstrual.</span></div>
+        </div>
+        <p class="text-sm text-[#4A4642]">
+          A endometriose pode se manifestar de diferentes formas, inclusive sem sintomas. Uma avaliação individualizada é importante para compreender cada caso.
+        </p>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 03 — ULTRASSOM PARA PESQUISA DE ENDOMETRIOSE -->
+    <section id="ultrassom-mapeamento-endometriose" class="bg-sand py-16 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <article class="editorial-card p-7 sm:p-10">
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-4">
+              <div class="img-placeholder aspect-[4/5] w-full" role="img" aria-label="Placeholder para imagem do exame de ultrassom para pesquisa de endometriose">
+                <span class="img-placeholder-badge">Placeholder — Ultrassom</span>
+                <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/endometriose-ultrassom.webp</code><br>Sugestão: 700 × 875 px</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-8">
+              <span class="eyebrow-label mb-3">INVESTIGAÇÃO ESPECIALIZADA</span>
+              <h2 class="heading-editorial text-3xl sm:text-[2.1rem] mb-4">
+                Ultrassom para pesquisa de endometriose em Salvador
+              </h2>
+              <div class="space-y-4 text-[15px] text-[#4A4642] mb-6">
+                <p>
+                  O ultrassom transvaginal direcionado à pesquisa de endometriose é um exame que permite avaliar detalhadamente as estruturas pélvicas, auxiliando na identificação e no mapeamento de possíveis lesões relacionadas à doença.
+                </p>
+                <p>
+                  Diferentemente da ultrassonografia ginecológica convencional, o exame segue uma abordagem direcionada à investigação da endometriose, considerando a localização e a extensão das alterações identificadas.
+                </p>
+              </div>
+
+              <h3 class="subheading-editorial text-lg mb-3">O que pode ser avaliado durante o exame?</h3>
+              <ul class="grid sm:grid-cols-2 gap-2.5 text-sm text-[#4A4642] mb-6">
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Útero e ovários.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Endometriomas ovarianos.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Ligamentos e estruturas pélvicas.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Possíveis lesões de endometriose profunda.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Segmentos intestinais e estruturas urinárias acessíveis ao método.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Mobilidade dos órgãos pélvicos e sinais indiretos de aderências.</span></li>
+              </ul>
+
+              <h3 class="subheading-editorial text-lg mb-2">Ultrassom para endometriose com preparo intestinal</h3>
+              <p class="text-[15px] text-[#4A4642] mb-3">
+                Quando indicado, o preparo intestinal contribui para uma melhor visualização de determinadas estruturas, auxiliando na investigação de possíveis lesões. As orientações de preparo são fornecidas individualmente pela equipe de atendimento.
+              </p>
+              <p class="text-[15px] text-[#4A4642] mb-6">
+                Uma avaliação especializada pode oferecer informações importantes para a investigação diagnóstica, o acompanhamento clínico e o planejamento do tratamento pela equipe médica responsável.
+              </p>
+
+              <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu ultrassom</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 04 — RESSONÂNCIA MAGNÉTICA -->
+    <section id="ressonancia-magnetica-endometriose" class="bg-cream py-16 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <article class="editorial-card p-7 sm:p-10">
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-4">
+              <div class="img-placeholder aspect-[4/5] w-full" role="img" aria-label="Placeholder para imagem do exame de ressonância magnética para endometriose">
+                <span class="img-placeholder-badge">Placeholder — Ressonância</span>
+                <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/endometriose-ressonancia.webp</code><br>Sugestão: 700 × 875 px</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-8">
+              <span class="eyebrow-label mb-3">DIAGNÓSTICO POR IMAGEM</span>
+              <h2 class="heading-editorial text-3xl sm:text-[2.1rem] mb-4">
+                Ressonância Magnética para Endometriose em Salvador
+              </h2>
+              <div class="space-y-4 text-[15px] text-[#4A4642] mb-6">
+                <p>
+                  A ressonância magnética de pelve com protocolo direcionado à pesquisa de endometriose é um exame que permite uma avaliação detalhada das estruturas pélvicas, auxiliando na identificação, localização e extensão das possíveis lesões relacionadas à doença.
+                </p>
+                <p>
+                  Por meio de imagens de alta resolução, o exame contribui para uma compreensão mais ampla das alterações anatômicas, oferecendo informações relevantes para a investigação diagnóstica e o planejamento terapêutico.
+                </p>
+              </div>
+
+              <h3 class="subheading-editorial text-lg mb-3">O que a ressonância magnética pode avaliar?</h3>
+              <ul class="grid sm:grid-cols-2 gap-2.5 text-sm text-[#4A4642] mb-6">
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Lesões de endometriose profunda.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Endometriomas ovarianos.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Alterações uterinas, como a adenomiose.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Possível comprometimento intestinal e urinário.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Localização e extensão das lesões.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Relação das lesões com os órgãos e estruturas adjacentes.</span></li>
+              </ul>
+
+              <h3 class="subheading-editorial text-lg mb-2">A importância do protocolo direcionado à endometriose</h3>
+              <div class="space-y-3 text-[15px] text-[#4A4642] mb-6">
+                <p>
+                  A realização do exame com protocolo direcionado e a interpretação por uma médica radiologista com experiência em diagnóstico por imagem da mulher são importantes para uma avaliação criteriosa dos achados.
+                </p>
+                <p>
+                  Cada exame é analisado considerando a história clínica, os sintomas e as particularidades da paciente, contribuindo para as decisões da equipe médica responsável pelo tratamento.
+                </p>
+              </div>
+
+              <h3 class="subheading-editorial text-lg mb-2">Onde realizar a ressonância magnética em Salvador?</h3>
+              <p class="text-[15px] text-[#4A4642] mb-3">
+                Minha atuação em ressonância magnética é realizada nas seguintes instituições hospitalares de Salvador:
+              </p>
+              <ul class="grid sm:grid-cols-2 gap-2.5 text-sm text-[#2C2A29] mb-4">
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital Aliança Star.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital Cardiopulmonar.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital São Rafael.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital Aeroporto.</span></li>
+              </ul>
+              <p class="text-sm text-[#4A4642] mb-6">
+                Entre em contato para confirmar a disponibilidade do protocolo de pesquisa de endometriose, o local de realização e as orientações de agendamento.
+              </p>
+
+              <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende sua ressonância</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 05 — EXAMES COMPLEMENTARES -->
+    <section id="exames-complementares" class="bg-sand py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="eyebrow-label mb-3">EXAMES COMPLEMENTARES</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Qual é o melhor exame para investigar endometriose: ultrassom ou ressonância magnética?
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            A ultrassonografia e a ressonância magnética são importantes métodos de investigação da endometriose. Cada exame possui características específicas e pode contribuir de maneira complementar para a avaliação da saúde feminina.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-7 mb-10">
+          <div class="editorial-card p-7">
+            <h3 class="subheading-editorial text-xl mb-4">Ultrassonografia</h3>
+            <ul class="space-y-3 text-sm text-[#4A4642]">
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Avaliação dinâmica das estruturas pélvicas.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Investigação de endometriomas e lesões de endometriose profunda.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Avaliação da mobilidade dos órgãos pélvicos.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Identificação de sinais indiretos de aderências.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Não utiliza radiação ionizante.</span></li>
+            </ul>
+          </div>
+
+          <div class="editorial-card p-7">
+            <h3 class="subheading-editorial text-xl mb-4">Ressonância magnética</h3>
+            <ul class="space-y-3 text-sm text-[#4A4642]">
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Avaliação anatômica detalhada da região pélvica.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Investigação da localização e extensão das lesões.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Avaliação complementar de estruturas e órgãos adjacentes.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Contribuição para o planejamento cirúrgico, quando indicado.</span></li>
+              <li class="flex items-start gap-2.5"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Não utiliza radiação ionizante.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center max-w-3xl mx-auto">
+          <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic mb-3">
+            Mais do que escolher um exame, é importante compreender as necessidades de cada paciente.
+          </p>
+          <p class="text-sm text-[#4A4642]">
+            A escolha do método de investigação deve considerar os sintomas, a história clínica, a indicação médica e as particularidades de cada caso. Em determinadas situações, os exames podem ser complementares. Resultados de imagem normais não excluem necessariamente a presença de endometriose.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 06 — AVALIAÇÃO ESPECIALIZADA -->
+    <section id="avaliacao-especializada" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="eyebrow-label mb-3">UM OLHAR ALÉM DAS IMAGENS</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-5">
+            A importância da avaliação especializada no diagnóstico da endometriose
+          </h2>
+          <div class="space-y-4 text-[15px] text-[#4A4642]">
+            <p>
+              A investigação da endometriose exige conhecimento das particularidades da doença, atenção aos detalhes e uma avaliação direcionada das estruturas que podem estar comprometidas.
+            </p>
+            <p>
+              Mais do que realizar um exame de imagem, é importante compreender a história clínica, os sintomas e as necessidades individuais de cada mulher. A interpretação criteriosa dos achados contribui para uma investigação mais detalhada e fornece informações relevantes para a condução do tratamento pela equipe médica responsável.
+            </p>
+            <p>
+              Minha abordagem é fundamentada no conhecimento científico, na atualização profissional e na escuta, valorizando o acolhimento e a individualidade de cada paciente durante a investigação diagnóstica.
+            </p>
+          </div>
+        </div>
+
+        <div class="editorial-card p-7 sm:p-9 mb-8">
+          <h3 class="subheading-editorial text-lg mb-4">O que orienta minha atuação</h3>
+          <ul class="grid sm:grid-cols-2 gap-3 text-sm text-[#4A4642]">
+            <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Conhecimento especializado em diagnóstico por imagem da mulher.</span></li>
+            <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Protocolos de imagem direcionados à investigação da endometriose.</span></li>
+            <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Análise criteriosa e individualizada dos exames.</span></li>
+            <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Medicina baseada em evidências científicas.</span></li>
+            <li class="editorial-pill-item sm:col-span-2"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Acolhimento, escuta e respeito à história de cada mulher.</span></li>
+          </ul>
+        </div>
+
+        <div class="text-center max-w-2xl mx-auto">
+          <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic mb-6">
+            Por trás de cada exame existe uma mulher que merece ser ouvida, compreendida e acolhida em sua busca por respostas.
+          </p>
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu exame</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 07 — PERGUNTAS FREQUENTES -->
+    <section id="faq-endometriose" class="bg-sand py-16 lg:py-24" x-data="{ openItem: 1 }">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="eyebrow-label mb-3">PERGUNTAS FREQUENTES</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Dúvidas sobre os exames para endometriose
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            Entender como funciona a investigação diagnóstica é importante para realizar seus exames com mais tranquilidade e segurança.
+          </p>
+        </div>
+
+        <div class="space-y-3 mb-10">
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 1 ? null : 1" :aria-expanded="openItem === 1" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Qual é o melhor exame para detectar endometriose?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 1 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 1" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              O ultrassom transvaginal direcionado à pesquisa de endometriose e a ressonância magnética de pelve são importantes métodos de investigação da doença. A escolha depende dos sintomas, da história clínica e da indicação médica. Em algumas situações, os exames podem ser complementares.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 2 ? null : 2" :aria-expanded="openItem === 2" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Qual a diferença entre o ultrassom transvaginal comum e o ultrassom para pesquisa de endometriose?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 2 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 2" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              O ultrassom para pesquisa de endometriose utiliza uma abordagem direcionada ao mapeamento de possíveis lesões, avaliando estruturas pélvicas, mobilidade dos órgãos e sinais de aderências, além das estruturas habitualmente examinadas na ultrassonografia ginecológica.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 3 ? null : 3" :aria-expanded="openItem === 3" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">O ultrassom para endometriose precisa de preparo intestinal?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 3 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 3" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              O preparo intestinal pode ser solicitado para melhorar a visualização de determinadas estruturas pélvicas e intestinais. As orientações dependem do protocolo utilizado e serão fornecidas pela equipe de atendimento no momento do agendamento.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 4 ? null : 4" :aria-expanded="openItem === 4" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">O ultrassom para pesquisa de endometriose dói?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 4 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 4" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              O exame pode causar algum desconforto, especialmente em pacientes que apresentam dor pélvica ou maior sensibilidade na região. A avaliação deve respeitar os limites, as necessidades e a individualidade de cada mulher.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 5 ? null : 5" :aria-expanded="openItem === 5" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">É possível ter endometriose mesmo com ultrassom ou ressonância normal?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 5 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 5" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Sim. Algumas lesões, especialmente as superficiais, podem não ser identificadas pelos exames de imagem. Por isso, a investigação deve considerar também os sintomas, a história clínica e a avaliação médica.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 6 ? null : 6" :aria-expanded="openItem === 6" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">A endometriose pode causar infertilidade feminina?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 6 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 6" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              A endometriose pode estar associada à dificuldade para engravidar, mas nem todas as mulheres com a doença apresentam infertilidade. Os exames de imagem podem auxiliar na avaliação de alterações anatômicas relacionadas à <a href="/saude-ginecologica-reprodutiva/" class="inline-link">saúde reprodutiva</a>.
+            </div>
+          </div>
+
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 7 ? null : 7" :aria-expanded="openItem === 7" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Onde fazer ultrassom e ressonância para endometriose em Salvador?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 7 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 7" x-cloak class="px-6 pb-5 text-sm text-[#4A4642] space-y-2">
+              <p>
+                A Dra. Rafaela Argones atua na investigação da endometriose por meio de exames de imagem em Salvador, com atendimento na Alpha Clínica de Imagem, em Alphaville I, e atuação em ressonância magnética nos hospitais Aliança Star, Cardiopulmonar, São Rafael e Aeroporto.
+              </p>
+              <p>
+                Para informações sobre disponibilidade de cada exame, locais de realização, preparo e agendamento, entre em contato pelo <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">WhatsApp (71) 98421-4495</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <p class="text-sm text-[#4A4642] mb-4">Ainda tem dúvidas sobre os exames ou precisa de orientações para o agendamento?</p>
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Entre em contato</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 08 — CTA FINAL -->
+    <section id="agendamento-endometriose" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="eyebrow-label mb-3">CUIDADO, CIÊNCIA E ACOLHIMENTO</span>
+        <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+          Sua busca por respostas merece um olhar especializado.
+        </h2>
+        <p class="text-[15px] text-[#4A4642] mb-5">
+          Compreender seus sintomas é uma etapa importante no cuidado com a sua saúde. Meu compromisso é oferecer uma avaliação cuidadosa, fundamentada na ciência e conduzida com sensibilidade, respeito e atenção à sua individualidade.
+        </p>
+        <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic mb-7">
+          Vamos juntas em busca de uma compreensão mais detalhada da sua saúde?
+        </p>
+        <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive mb-4">Agende seu exame</a>
+        <p class="text-xs text-[#736D66]">Atendimento mediante agendamento em Salvador – BA.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ GLOBAL -->
+  <footer class="bg-[#EFECE6] border-t border-[#E5DFD7] pt-14 pb-8 text-sm text-[#4A4642]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-8 pb-10 border-b border-[#E5DFD7]">
+        <div>
+          <p class="font-serif-editorial text-xl font-medium text-[#4A2C2A] mb-2">Dra. Rafaela Argones</p>
+          <p class="text-xs leading-relaxed mb-3">
+            Médica radiologista em Salvador, com atuação dedicada ao diagnóstico por imagem da mulher, endometriose, infertilidade feminina, tumores ginecológicos e saúde mamária.
+          </p>
+          <p class="text-xs font-semibold tracking-wider text-[#2C2A29]">CRM-BA 18659 | RQE 10528</p>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Navegação</p>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/" class="hover:text-[#4A2C2A]">Início</a></li>
+            <li><a href="/#sobre" class="hover:text-[#4A2C2A]">Quem sou</a></li>
+            <li><a href="/#areas-de-atuacao" class="hover:text-[#4A2C2A]">Áreas de atuação</a></li>
+            <li><a href="/#faq" class="hover:text-[#4A2C2A]">Dúvidas frequentes</a></li>
+            <li><a href="/#onde-me-encontrar" class="hover:text-[#4A2C2A]">Onde me encontrar</a></li>
+            <li><a href="/endometriose/" class="hover:text-[#4A2C2A]">Endometriose</a></li>
+            <li><a href="/saude-mamaria/" class="hover:text-[#4A2C2A]">Saúde Mamária</a></li>
+            <li><a href="/saude-ginecologica-reprodutiva/" class="hover:text-[#4A2C2A]">Saúde Ginecológica e Reprodutiva</a></li>
+            <li><a href="/segunda-leitura-de-laudos/" class="hover:text-[#4A2C2A]">Segunda Leitura de Laudos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Redes sociais</p>
+          <div class="flex flex-col gap-2.5 text-xs">
+            <a href="https://www.instagram.com/rafaelaargones/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1.5 rounded-full border border-[#D6CEC3] hover:border-[#6E2E3A] w-fit">
+              Instagram: @rafaelaargones
+            </a>
+            <a href="https://br.linkedin.com/in/rafaela-argones-23643147" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1.5 rounded-full border border-[#D6CEC3] hover:border-[#6E2E3A] w-fit">
+              LinkedIn: Rafaela Argones
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Contato</p>
+          <p class="text-xs font-semibold text-[#2C2A29] mb-1">Alpha Clínica de Imagem</p>
+          <p class="text-xs leading-relaxed mb-2">
+            Av. Luís Viana Filho, 7416, Ed. Alpha Medical Center, sala 504, Alphaville I, Salvador – BA, CEP 41730-101.
+          </p>
+          <p class="text-xs mb-2">
+            WhatsApp: <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">(71) 98421-4495</a>
+          </p>
+          <p class="text-xs leading-relaxed">
+            Horário de atendimento:<br>
+            Segunda a sexta-feira, das 8h às 18h.<br>
+            Atendimento mediante agendamento.
+          </p>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Locais de atuação</p>
+          <ul class="space-y-1.5 text-xs">
+            <li>Alpha Clínica de Imagem</li>
+            <li>Hospital Aliança Star</li>
+            <li>Hospital Cardiopulmonar</li>
+            <li>Hospital São Rafael</li>
+            <li>Hospital Aeroporto</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-[#736D66] space-y-1.5">
+        <p>As informações disponibilizadas neste site possuem caráter informativo e não substituem a avaliação médica individualizada.</p>
+        <p>© 2026 Dra. Rafaela Argones. Todos os direitos reservados.</p>
+        <p>Política de Privacidade · Desenvolvido por <strong>Axtra Venture</strong>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Agendar atendimento pelo WhatsApp">
+    <span>WhatsApp · Agendar</span>
+  </a>
+
+  <script src="/assets/js/script.js"></script>
+</body>
+</html>

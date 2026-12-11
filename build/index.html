@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dra. Rafaela Argones | Radiologista em Salvador</title>
+  <meta name="description" content="Radiologia e diagnóstico por imagem da mulher em Salvador. Avaliação especializada em endometriose, saúde mamária, infertilidade feminina e segunda leitura de laudos.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Dra. Rafaela Argones | Radiologista em Salvador">
+  <meta property="og:description" content="Radiologia e diagnóstico por imagem da mulher em Salvador. Avaliação especializada em endometriose, saúde mamária, infertilidade feminina e segunda leitura de laudos.">
+  <!-- Canonical e og:image pendentes de definição do domínio oficial e envio dos assets -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body x-data="{ mobileMenuOpen: false }">
+
+  <!-- HEADER GLOBAL -->
+  <header class="site-header">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <!-- Logo (placeholder tipográfico até envio de /assets/img/logo.png) -->
+        <a href="/" class="flex items-center gap-3 shrink-0 group" aria-label="Dra. Rafaela Argones — Página Inicial" data-placeholder="/assets/img/logo.png">
+          <span class="w-10 h-10 rounded-full border border-[#6E2E3A]/40 flex items-center justify-center font-serif-editorial text-lg font-semibold text-[#6E2E3A]">RA</span>
+          <span class="hidden sm:flex flex-col leading-tight">
+            <span class="font-serif-editorial text-lg font-medium text-[#4A2C2A]">Dra. Rafaela Argones</span>
+            <span class="text-[11px] uppercase tracking-[0.12em] text-[#736D66]">Radiologia da Mulher</span>
+          </span>
+        </a>
+
+        <!-- Navegação Desktop -->
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Menu principal">
+          <a href="/" class="nav-link is-active" aria-current="page">Início</a>
+          <a href="/endometriose/" class="nav-link">Endometriose</a>
+          <a href="/saude-mamaria/" class="nav-link">Saúde Mamária</a>
+          <a href="/saude-ginecologica-reprodutiva/" class="nav-link">Saúde Ginecológica e Reprodutiva</a>
+          <a href="/segunda-leitura-de-laudos/" class="nav-link">Segunda Leitura de Laudos</a>
+        </nav>
+
+        <!-- CTA Desktop + Botão Mobile -->
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive hidden sm:inline-flex">Agende seu exame</a>
+          <button type="button" @click="mobileMenuOpen = !mobileMenuOpen" :aria-expanded="mobileMenuOpen" aria-controls="mobile-menu" class="lg:hidden p-2 rounded border border-[#E5DFD7] text-[#4A2C2A]" aria-label="Abrir menu de navegação">
+            <span class="sr-only">Menu</span>
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              <path x-show="mobileMenuOpen" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" x-show="mobileMenuOpen" x-cloak x-transition class="lg:hidden bg-[#FAF8F5] border-t border-[#E5DFD7]">
+      <nav class="max-w-6xl mx-auto px-4 py-5 flex flex-col gap-3" aria-label="Menu principal móvel">
+        <a href="/" class="py-2 text-sm font-semibold text-[#4A2C2A]" aria-current="page" @click="mobileMenuOpen = false">Início</a>
+        <a href="/endometriose/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Endometriose</a>
+        <a href="/saude-mamaria/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Saúde Mamária</a>
+        <a href="/saude-ginecologica-reprodutiva/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Saúde Ginecológica e Reprodutiva</a>
+        <a href="/segunda-leitura-de-laudos/" class="py-2 text-sm text-[#4A4642]" @click="mobileMenuOpen = false">Segunda Leitura de Laudos</a>
+        <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive mt-2 w-full text-center">Agende seu exame</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SEÇÃO 01 — HERO -->
+    <section id="inicio" class="bg-sand relative overflow-hidden py-10 lg:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 items-center gap-8 lg:gap-0">
+          <!-- Cartão de Conteúdo Sobreposto à Esquerda -->
+          <div class="lg:col-span-6 lg:z-10 bg-[#FAF8F5] border border-[#E5DFD7] rounded-lg p-7 sm:p-10 shadow-sm">
+            <span class="eyebrow-label mb-4">Dra. Rafaela Argones</span>
+            <h1 class="heading-editorial text-3xl sm:text-4xl lg:text-[2.65rem] mb-4">
+              Radiologia e Diagnóstico por Imagem da Mulher em Salvador
+            </h1>
+            <p class="font-serif-editorial text-xl sm:text-2xl text-[#6E2E3A] italic mb-4">
+              Precisão no olhar. Sensibilidade no cuidado.
+            </p>
+            <p class="text-[15px] text-[#4A4642] mb-4">
+              Médica especialista em Radiologia e Diagnóstico por Imagem, com atuação dedicada à investigação de endometriose, infertilidade feminina, tumores ginecológicos e saúde mamária. Unindo conhecimento científico, tecnologia e acolhimento para uma avaliação cuidadosa e individualizada.
+            </p>
+            <p class="text-xs font-semibold tracking-[0.1em] uppercase text-[#736D66] mb-6">
+              CRM-BA 18659 | RQE 10528
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 mb-5">
+              <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu exame</a>
+              <a href="#areas-de-atuacao" class="btn-outline-editorial">Conheça minhas áreas de atuação</a>
+            </div>
+            <p class="text-xs text-[#736D66] tracking-wide">
+              Alphaville I · Salvador – BA
+            </p>
+          </div>
+
+          <!-- Placeholder Fotografia Hero à Direita -->
+          <div class="lg:col-span-7 lg:-ml-12">
+            <div class="img-placeholder min-h-[340px] sm:min-h-[440px] lg:min-h-[520px] w-full" role="img" aria-label="Placeholder para fotografia profissional da Dra. Rafaela Argones na seção Hero">
+              <span class="img-placeholder-badge">Placeholder — Hero Home</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/hero-home.webp</code><br>Sugestão: 1200 × 900 px · Retrato profissional editorial da médica</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 02 — QUEM SOU -->
+    <section id="sobre" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7">
+            <span class="eyebrow-label mb-3">QUEM SOU</span>
+            <h2 class="heading-editorial text-3xl sm:text-4xl mb-6">
+              Radiologista em Salvador com atuação especializada em diagnóstico por imagem da mulher
+            </h2>
+            <div class="space-y-4 text-[15px] text-[#4A4642]">
+              <p>
+                Sou a Dra. Rafaela Argones, médica especialista em Radiologia e Diagnóstico por Imagem, com atuação dedicada à investigação de endometriose, infertilidade feminina, tumores ginecológicos e saúde mamária.
+              </p>
+              <p>
+                Realizo exames de ultrassonografia e ressonância magnética voltados à saúde feminina, além da segunda leitura de exames de imagem, contribuindo para uma investigação diagnóstica detalhada e auxiliando nas decisões médicas.
+              </p>
+              <p>
+                Acredito que o diagnóstico por imagem vai muito além da interpretação de exames. Por trás de cada imagem existe uma mulher, sua história, suas dúvidas e a busca por respostas. Por isso, valorizo uma medicina baseada em evidências científicas, escuta, sensibilidade e atenção às particularidades de cada paciente.
+              </p>
+              <p>
+                Sou proprietária da Alpha Clínica de Imagem, em Alphaville I, Salvador, e atuo também nos hospitais São Rafael, Cardiopulmonar, Aliança Star e Aeroporto.
+              </p>
+            </div>
+            <p class="text-xs font-semibold tracking-[0.1em] uppercase text-[#736D66] mt-5">
+              CRM-BA 18659 | RQE 10528
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="img-placeholder aspect-[4/5] w-full max-w-md mx-auto" role="img" aria-label="Placeholder para retrato institucional da Dra. Rafaela Argones">
+              <span class="img-placeholder-badge">Placeholder — Quem Sou</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/dra-rafaela-retrato.webp</code><br>Sugestão: 600 × 750 px · Retrato vertical acolhedor</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12 pt-8 border-t border-[#E5DFD7] text-center max-w-2xl mx-auto">
+          <p class="font-serif-editorial text-2xl sm:text-[1.65rem] text-[#4A2C2A] italic mb-6">
+            Sua saúde merece um olhar atento, especializado e sensível às suas necessidades. Estou aqui para acolher você e contribuir na sua busca por respostas.
+          </p>
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu atendimento</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 03 — FORMAÇÃO E TRAJETÓRIA: OCULTA / PENDENTE DE VALIDAÇÃO MÉDICA (publicar_antes_da_validacao: false) -->
+
+    <!-- SEÇÃO 04 — ÁREAS DE ATUAÇÃO -->
+    <section id="areas-de-atuacao" class="bg-sand py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="eyebrow-label mb-3">ÁREAS DE ATUAÇÃO</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Exames especializados em diagnóstico por imagem da mulher em Salvador
+          </h2>
+          <p class="text-[15px] text-[#4A4642] mb-3">
+            Dores pélvicas persistentes, cólicas intensas, dificuldade para engravidar, alterações mamárias ou dúvidas sobre exames anteriores. Cada mulher tem uma história, e uma investigação diagnóstica cuidadosa pode contribuir para a busca por respostas.
+          </p>
+          <p class="text-sm font-semibold text-[#2C2A29]">
+            Conheça as áreas em que posso ajudar você:
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-7">
+          <!-- Card 01 -->
+          <article class="editorial-card editorial-card-interactive overflow-hidden flex flex-col">
+            <div class="img-placeholder aspect-[16/10] rounded-none border-0 border-b border-[#E5DFD7]" role="img" aria-label="Placeholder para imagem da área de Endometriose">
+              <span class="img-placeholder-badge">Placeholder — Card 01</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/area-endometriose.webp</code><br>Sugestão: 800 × 500 px</span>
+            </div>
+            <div class="p-7 flex flex-col flex-1">
+              <span class="font-serif-editorial text-2xl text-[#6E2E3A] mb-1">01</span>
+              <h3 class="subheading-editorial text-lg mb-2">01 — Endometriose</h3>
+              <p class="text-sm text-[#4A4642] mb-6 flex-1">
+                Ultrassom para pesquisa de endometriose e ressonância magnética de pelve, com avaliação detalhada das alterações relacionadas à doença.
+              </p>
+              <div>
+                <a href="/endometriose/" class="btn-olive" aria-label="Saiba mais sobre Endometriose">Saiba mais</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 02 -->
+          <article class="editorial-card editorial-card-interactive overflow-hidden flex flex-col">
+            <div class="img-placeholder aspect-[16/10] rounded-none border-0 border-b border-[#E5DFD7]" role="img" aria-label="Placeholder para imagem da área de Saúde Mamária">
+              <span class="img-placeholder-badge">Placeholder — Card 02</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/area-saude-mamaria.webp</code><br>Sugestão: 800 × 500 px</span>
+            </div>
+            <div class="p-7 flex flex-col flex-1">
+              <span class="font-serif-editorial text-2xl text-[#6E2E3A] mb-1">02</span>
+              <h3 class="subheading-editorial text-lg mb-2">02 — Saúde mamária</h3>
+              <p class="text-sm text-[#4A4642] mb-6 flex-1">
+                Ultrassom de mama e ressonância magnética das mamas, voltados à investigação de alterações mamárias e à avaliação diagnóstica complementar.
+              </p>
+              <div>
+                <a href="/saude-mamaria/" class="btn-olive" aria-label="Saiba mais sobre Saúde mamária">Saiba mais</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="editorial-card editorial-card-interactive overflow-hidden flex flex-col">
+            <div class="img-placeholder aspect-[16/10] rounded-none border-0 border-b border-[#E5DFD7]" role="img" aria-label="Placeholder para imagem da área de Saúde Ginecológica e Reprodutiva">
+              <span class="img-placeholder-badge">Placeholder — Card 03</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/area-saude-ginecologica.webp</code><br>Sugestão: 800 × 500 px</span>
+            </div>
+            <div class="p-7 flex flex-col flex-1">
+              <span class="font-serif-editorial text-2xl text-[#6E2E3A] mb-1">03</span>
+              <h3 class="subheading-editorial text-lg mb-2">03 — Saúde ginecológica e reprodutiva</h3>
+              <p class="text-sm text-[#4A4642] mb-6 flex-1">
+                Investigação por imagem da infertilidade feminina, histerorressonância e avaliação especializada de tumores ginecológicos.
+              </p>
+              <div>
+                <a href="/saude-ginecologica-reprodutiva/" class="btn-olive" aria-label="Saiba mais sobre Saúde ginecológica e reprodutiva">Saiba mais</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 04 -->
+          <article class="editorial-card editorial-card-interactive overflow-hidden flex flex-col">
+            <div class="img-placeholder aspect-[16/10] rounded-none border-0 border-b border-[#E5DFD7]" role="img" aria-label="Placeholder para imagem da área de Segunda Leitura de Laudos">
+              <span class="img-placeholder-badge">Placeholder — Card 04</span>
+              <span class="img-placeholder-meta">Arquivo previsto: <code>/assets/img/area-segunda-leitura.webp</code><br>Sugestão: 800 × 500 px</span>
+            </div>
+            <div class="p-7 flex flex-col flex-1">
+              <span class="font-serif-editorial text-2xl text-[#6E2E3A] mb-1">04</span>
+              <h3 class="subheading-editorial text-lg mb-2">04 — Segunda leitura de laudos</h3>
+              <p class="text-sm text-[#4A4642] mb-6 flex-1">
+                Reavaliação especializada de exames de imagem realizados anteriormente, oferecendo uma análise complementar dos achados relacionados à saúde da mulher.
+              </p>
+              <div>
+                <a href="/segunda-leitura-de-laudos/" class="btn-olive" aria-label="Saiba mais sobre Segunda leitura de laudos">Saiba mais</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 05 — MEU COMPROMISSO COM VOCÊ -->
+    <section id="diferenciais" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="eyebrow-label mb-3">MEU COMPROMISSO COM VOCÊ</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Um diagnóstico por imagem que une ciência, precisão e sensibilidade
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            Acredito que cuidar da saúde da mulher exige mais do que conhecimento técnico. Exige escuta, atenção aos detalhes e respeito à individualidade de cada paciente.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="editorial-card p-6">
+            <h3 class="subheading-editorial text-base mb-2">01 — Dedicação à saúde da mulher</h3>
+            <p class="text-sm text-[#4A4642]">Atuação direcionada à investigação de endometriose, infertilidade feminina, tumores ginecológicos e saúde mamária.</p>
+          </div>
+          <div class="editorial-card p-6">
+            <h3 class="subheading-editorial text-base mb-2">02 — Medicina baseada em evidências</h3>
+            <p class="text-sm text-[#4A4642]">Conhecimento científico e atualização profissional contínua orientando cada avaliação diagnóstica.</p>
+          </div>
+          <div class="editorial-card p-6">
+            <h3 class="subheading-editorial text-base mb-2">03 — Precisão e atenção aos detalhes</h3>
+            <p class="text-sm text-[#4A4642]">Interpretação criteriosa das imagens, considerando a história clínica e as particularidades de cada investigação.</p>
+          </div>
+          <div class="editorial-card p-6">
+            <h3 class="subheading-editorial text-base mb-2">04 — Acolhimento e individualidade</h3>
+            <p class="text-sm text-[#4A4642]">Uma abordagem que valoriza a escuta, o respeito e a sensibilidade durante a investigação da saúde feminina.</p>
+          </div>
+          <!-- Diferencial 05 (Formação nacional e internacional) permanece oculto até validação da formação pela médica -->
+          <div class="editorial-card p-6 md:col-span-2 max-w-2xl mx-auto w-full">
+            <h3 class="subheading-editorial text-base mb-2">06 — Integração com o cuidado médico</h3>
+            <p class="text-sm text-[#4A4642]">Avaliações por imagem que buscam fornecer informações relevantes para as decisões da equipe médica responsável pelo acompanhamento da paciente.</p>
+          </div>
+        </div>
+
+        <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic text-center max-w-2xl mx-auto mt-10">
+          Por trás de cada imagem existe uma mulher. É essa compreensão que orienta o meu trabalho.
+        </p>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 06 — ATUAÇÃO CLÍNICA E HOSPITALAR -->
+    <section id="locais-de-atendimento" class="bg-sand py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="eyebrow-label mb-3">ATUAÇÃO CLÍNICA E HOSPITALAR</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+            Diagnóstico por imagem da mulher em instituições de saúde de Salvador
+          </h2>
+          <p class="text-[15px] text-[#4A4642]">
+            Minha atuação profissional integra o atendimento na Alpha Clínica de Imagem e a prática hospitalar em Salvador, associando conhecimento especializado, tecnologia e atenção às necessidades de cada paciente.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+          <div class="editorial-card p-8 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-semibold tracking-[0.12em] uppercase text-[#6E2E3A] block mb-2">ATENDIMENTO CLÍNICO</span>
+              <h3 class="subheading-editorial text-xl mb-3">Alpha Clínica de Imagem</h3>
+              <p class="text-sm text-[#4A4642] mb-4">
+                Localizada em Alphaville I, a Alpha Clínica de Imagem é um espaço dedicado ao diagnóstico por imagem, onde minha atuação é orientada pelo cuidado individualizado, pela investigação criteriosa e pelo acolhimento.
+              </p>
+            </div>
+            <p class="text-xs font-semibold tracking-wide text-[#736D66] pt-4 border-t border-[#E5DFD7]">
+              Ed. Alpha Medical Center · Alphaville I · Salvador – BA.
+            </p>
+          </div>
+
+          <div class="editorial-card p-8 flex flex-col justify-between">
+            <div>
+              <h3 class="subheading-editorial text-xl mb-3">Atuação hospitalar em ressonância magnética</h3>
+              <p class="text-sm text-[#4A4642] mb-4">
+                Realizo minha atuação em ressonância magnética em quatro instituições hospitalares de Salvador, contribuindo para a investigação diagnóstica de diferentes condições relacionadas à saúde feminina.
+              </p>
+              <ul class="grid sm:grid-cols-2 gap-2.5 text-sm text-[#2C2A29] mb-4">
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital Aliança Star.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital Cardiopulmonar.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital São Rafael.</span></li>
+                <li class="editorial-pill-item"><span class="editorial-pill-dot" aria-hidden="true"></span><span>Hospital Aeroporto.</span></li>
+              </ul>
+            </div>
+            <p class="text-xs text-[#736D66] pt-4 border-t border-[#E5DFD7]">
+              Para informações sobre a disponibilidade dos exames, locais de realização e orientações de agendamento, entre em contato com a equipe de atendimento.
+            </p>
+          </div>
+        </div>
+
+        <div class="text-center mt-10">
+          <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Informações e agendamento</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 07 — MUITO ALÉM DO DIAGNÓSTICO -->
+    <section id="proposito" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="eyebrow-label mb-3">MUITO ALÉM DO DIAGNÓSTICO</span>
+        <h2 class="heading-editorial text-3xl sm:text-4xl mb-6">
+          Antes de interpretar imagens, é preciso compreender histórias.
+        </h2>
+        <div class="space-y-4 text-[15px] text-[#4A4642] mb-10">
+          <p>
+            Cada mulher chega até mim com uma história, suas particularidades, dúvidas e expectativas. Acredito que a medicina deve respeitar essa individualidade, associando conhecimento científico à sensibilidade de compreender o que cada paciente está vivendo.
+          </p>
+          <p>
+            Meu propósito é contribuir para que mulheres encontrem respostas sobre sua saúde por meio de uma investigação diagnóstica cuidadosa, precisa e acolhedora.
+          </p>
+        </div>
+
+        <div class="editorial-card p-8 sm:p-10 max-w-xl mx-auto">
+          <p class="font-serif-editorial text-2xl sm:text-[1.75rem] text-[#4A2C2A] leading-snug mb-3">
+            Ciência para investigar.<br>
+            Sensibilidade para compreender.<br>
+            Cuidado para acolher.
+          </p>
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[#6E2E3A]">
+            Dra. Rafaela Argones
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 08 — EXPERIÊNCIAS E CONFIANÇA: SEÇÃO DESATIVADA (exibir_secao: false) -->
+
+    <!-- SEÇÃO 09 — DÚVIDAS FREQUENTES -->
+    <section id="faq" class="bg-sand py-16 lg:py-24" x-data="{ openItem: 1 }">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="eyebrow-label mb-3">DÚVIDAS FREQUENTES</span>
+          <h2 class="heading-editorial text-3xl sm:text-4xl">
+            Perguntas frequentes sobre radiologia e diagnóstico por imagem da mulher em Salvador
+          </h2>
+        </div>
+
+        <div class="space-y-3">
+          <!-- FAQ 1 -->
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 1 ? null : 1" :aria-expanded="openItem === 1" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Onde a Dra. Rafaela Argones atende em Salvador?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 1 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 1" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Atendo na <a href="#locais-de-atendimento" class="inline-link">Alpha Clínica de Imagem</a>, localizada no Alpha Medical Center, em Alphaville I, Salvador – BA, além da minha atuação nos hospitais Aliança Star, Cardiopulmonar, São Rafael e Aeroporto.
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 2 ? null : 2" :aria-expanded="openItem === 2" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Quais são as especialidades e áreas de atuação da Dra. Rafaela Argones?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 2 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 2" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Sou médica especialista em Radiologia e Diagnóstico por Imagem, com atuação dedicada à investigação de <a href="/endometriose/" class="inline-link">endometriose</a>, <a href="/saude-ginecologica-reprodutiva/" class="inline-link">infertilidade feminina</a>, <a href="/saude-ginecologica-reprodutiva/" class="inline-link">tumores ginecológicos</a>, <a href="/saude-mamaria/" class="inline-link">saúde mamária</a> e <a href="/segunda-leitura-de-laudos/" class="inline-link">segunda leitura de exames de imagem</a>.
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 3 ? null : 3" :aria-expanded="openItem === 3" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Onde fazer ultrassom para pesquisa de endometriose em Salvador?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 3 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 3" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Atendo na Alpha Clínica de Imagem, em Alphaville I, Salvador. Entre em contato para informações sobre disponibilidade, preparo e agendamento do ultrassom direcionado à <a href="/endometriose/" class="inline-link">pesquisa de endometriose</a>.
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 4 ? null : 4" :aria-expanded="openItem === 4" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Em quais hospitais a Dra. Rafaela realiza ressonância magnética?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 4 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 4" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Minha atuação em ressonância magnética acontece nos hospitais Aliança Star, Cardiopulmonar, São Rafael e Aeroporto, em Salvador. A disponibilidade de cada exame deve ser confirmada no agendamento.
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 5 ? null : 5" :aria-expanded="openItem === 5" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">A Dra. Rafaela realiza segunda leitura de laudos?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 5 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 5" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Sim. Realizo <a href="/segunda-leitura-de-laudos/" class="inline-link">avaliações complementares de exames de imagem</a> relacionados à saúde da mulher, considerando as imagens originais, os achados anteriores e a história clínica de cada paciente.
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 6 ? null : 6" :aria-expanded="openItem === 6" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">O atendimento é particular ou por convênio?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 6 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 6" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              Para informações sobre modalidades de atendimento, convênios, valores e disponibilidade, entre em contato com a equipe pelo <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">WhatsApp</a>.
+            </div>
+          </div>
+
+          <!-- FAQ 7 -->
+          <div class="editorial-card overflow-hidden">
+            <h3>
+              <button type="button" @click="openItem = openItem === 7 ? null : 7" :aria-expanded="openItem === 7" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+                <span class="subheading-editorial text-[15px]">Como agendar um exame com a Dra. Rafaela Argones?</span>
+                <span class="text-lg text-[#6E2E3A] shrink-0" x-text="openItem === 7 ? '−' : '+'" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div x-show="openItem === 7" x-cloak class="px-6 pb-5 text-sm text-[#4A4642]">
+              O agendamento pode ser solicitado pelo <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">WhatsApp (71) 98421-4495</a>, onde você receberá informações sobre disponibilidade, locais de realização e orientações para seus exames.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 10 — ONDE ME ENCONTRAR -->
+    <section id="onde-me-encontrar" class="bg-cream py-16 lg:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6">
+            <span class="eyebrow-label mb-3">ONDE ME ENCONTRAR</span>
+            <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+              Diagnóstico por imagem da mulher em Alphaville, Salvador
+            </h2>
+            <p class="text-[15px] text-[#4A4642] mb-6">
+              Na Alpha Clínica de Imagem, você encontra um espaço de atendimento que valoriza o cuidado individualizado, o acolhimento e a atenção à saúde feminina.
+            </p>
+
+            <div class="editorial-card p-6 sm:p-7 space-y-4">
+              <h3 class="subheading-editorial text-lg">Alpha Clínica de Imagem</h3>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#736D66] mb-1">Endereço</p>
+                <p class="text-sm text-[#4A4642]">
+                  Avenida Luís Viana Filho, 7416<br>
+                  Edifício Alpha Medical Center — Sala 504<br>
+                  Alphaville I, Salvador – BA<br>
+                  CEP 41730-101
+                </p>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#736D66] mb-1">Horário de atendimento</p>
+                <p class="text-sm text-[#4A4642]">
+                  Segunda a sexta-feira, das 8h às 18h.<br>
+                  Atendimento mediante agendamento prévio.
+                </p>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#736D66] mb-1">Telefone e WhatsApp</p>
+                <p class="text-sm">
+                  <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">(71) 98421-4495</a>
+                </p>
+              </div>
+              <div class="pt-2">
+                <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu atendimento</a>
+                <!-- Botão "Como chegar" pendente de fornecimento do link oficial do Google Maps -->
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="img-placeholder min-h-[340px] sm:min-h-[400px] w-full" role="region" aria-label="Espaço reservado para o mapa oficial da Alpha Clínica de Imagem">
+              <span class="img-placeholder-badge">Espaço Reservado — Google Maps</span>
+              <span class="img-placeholder-meta">Aguardando iframe oficial do Google Maps para a Alpha Clínica de Imagem (Alphaville I, Salvador – BA).</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 11 — CTA FINAL -->
+    <section id="contato" class="bg-sand py-16 lg:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="eyebrow-label mb-3">UM OLHAR DEDICADO À SUA SAÚDE</span>
+        <h2 class="heading-editorial text-3xl sm:text-4xl mb-4">
+          Compreender sua saúde é uma forma de cuidar de você.
+        </h2>
+        <p class="text-[15px] text-[#4A4642] mb-5">
+          Meu propósito é contribuir para que cada mulher encontre respostas sobre sua saúde, por meio de uma avaliação especializada, fundamentada na ciência e conduzida com precisão, sensibilidade e acolhimento.
+        </p>
+        <p class="font-serif-editorial text-2xl text-[#4A2C2A] italic mb-7">
+          Sua história merece atenção. Sua saúde merece um olhar individualizado.
+        </p>
+        <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="btn-olive">Agende seu atendimento</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- SEÇÃO 12 — RODAPÉ GLOBAL -->
+  <footer class="bg-[#EFECE6] border-t border-[#E5DFD7] pt-14 pb-8 text-sm text-[#4A4642]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-8 pb-10 border-b border-[#E5DFD7]">
+        <!-- Coluna 1 -->
+        <div>
+          <p class="font-serif-editorial text-xl font-medium text-[#4A2C2A] mb-2">Dra. Rafaela Argones</p>
+          <p class="text-xs leading-relaxed mb-3">
+            Médica radiologista em Salvador, com atuação dedicada ao diagnóstico por imagem da mulher, endometriose, infertilidade feminina, tumores ginecológicos e saúde mamária.
+          </p>
+          <p class="text-xs font-semibold tracking-wider text-[#2C2A29]">CRM-BA 18659 | RQE 10528</p>
+        </div>
+
+        <!-- Coluna 2 -->
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Navegação</p>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/" class="hover:text-[#4A2C2A]">Início</a></li>
+            <li><a href="/#sobre" class="hover:text-[#4A2C2A]">Quem sou</a></li>
+            <li><a href="/#areas-de-atuacao" class="hover:text-[#4A2C2A]">Áreas de atuação</a></li>
+            <li><a href="/#faq" class="hover:text-[#4A2C2A]">Dúvidas frequentes</a></li>
+            <li><a href="/#onde-me-encontrar" class="hover:text-[#4A2C2A]">Onde me encontrar</a></li>
+            <li><a href="/endometriose/" class="hover:text-[#4A2C2A]">Endometriose</a></li>
+            <li><a href="/saude-mamaria/" class="hover:text-[#4A2C2A]">Saúde Mamária</a></li>
+            <li><a href="/saude-ginecologica-reprodutiva/" class="hover:text-[#4A2C2A]">Saúde Ginecológica e Reprodutiva</a></li>
+            <li><a href="/segunda-leitura-de-laudos/" class="hover:text-[#4A2C2A]">Segunda Leitura de Laudos</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 3 -->
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Redes sociais</p>
+          <div class="flex flex-col gap-2.5 text-xs">
+            <a href="https://www.instagram.com/rafaelaargones/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1.5 rounded-full border border-[#D6CEC3] hover:border-[#6E2E3A] w-fit">
+              Instagram: @rafaelaargones
+            </a>
+            <a href="https://br.linkedin.com/in/rafaela-argones-23643147" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1.5 rounded-full border border-[#D6CEC3] hover:border-[#6E2E3A] w-fit">
+              LinkedIn: Rafaela Argones
+            </a>
+          </div>
+        </div>
+
+        <!-- Coluna 4 -->
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Contato</p>
+          <p class="text-xs font-semibold text-[#2C2A29] mb-1">Alpha Clínica de Imagem</p>
+          <p class="text-xs leading-relaxed mb-2">
+            Av. Luís Viana Filho, 7416, Ed. Alpha Medical Center, sala 504, Alphaville I, Salvador – BA, CEP 41730-101.
+          </p>
+          <p class="text-xs mb-2">
+            WhatsApp: <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="inline-link">(71) 98421-4495</a>
+          </p>
+          <p class="text-xs leading-relaxed">
+            Horário de atendimento:<br>
+            Segunda a sexta-feira, das 8h às 18h.<br>
+            Atendimento mediante agendamento.
+          </p>
+        </div>
+
+        <!-- Coluna 5 -->
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#2C2A29] mb-3">Locais de atuação</p>
+          <ul class="space-y-1.5 text-xs">
+            <li>Alpha Clínica de Imagem</li>
+            <li>Hospital Aliança Star</li>
+            <li>Hospital Cardiopulmonar</li>
+            <li>Hospital São Rafael</li>
+            <li>Hospital Aeroporto</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-[#736D66] space-y-1.5">
+        <p>As informações disponibilizadas neste site possuem caráter informativo e não substituem a avaliação médica individualizada.</p>
+        <p>© 2026 Dra. Rafaela Argones. Todos os direitos reservados.</p>
+        <p>Política de Privacidade · Desenvolvido por <strong>Axtra Venture</strong>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5571984214495" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Agendar atendimento pelo WhatsApp">
+    <span>WhatsApp · Agendar</span>
+  </a>
+
+  <script src="/assets/js/script.js"></script>
+</body>
+</html>
