@@ -33,6 +33,23 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+        
+      - name: Corrigir caminhos para a prévia do GitHub Pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          for arquivo in Path("build").rglob("*.html"):
+              texto = arquivo.read_text(encoding="utf-8")
+              texto = re.sub(
+                  r'((?:href|src|action|poster)=["\'])/(?!/|site-drarafaela/)',
+                  r'\1/site-drarafaela/',
+                  texto
+              )
+              arquivo.write_text(texto, encoding="utf-8")
+          PY
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
